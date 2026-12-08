@@ -948,7 +948,9 @@ static MsgInfo *vcal_parse_msg(const gchar *file, FolderItem *item, int num)
 	flags.perm_flags = 0;
 	flags.tmp_flags = 0;
 	msginfo = procheader_parse_file(file, flags, TRUE, TRUE);
-	
+	if (!msginfo)
+		return NULL;
+
 	msginfo->msgnum = num;
 	msginfo->folder = item;
 	return msginfo;
