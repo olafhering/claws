@@ -7,10 +7,10 @@
 #
 msgid ""
 msgstr ""
-"Project-Id-Version: claws-mail 4.2.0\n"
+"Project-Id-Version: claws-mail 4.4.0\n"
 "Report-Msgid-Bugs-To: paul@claws-mail.org\n"
-"POT-Creation-Date: 2026-12-06 22:05+0000\n"
-"PO-Revision-Date: 2026-03-16 18:49+0200\n"
+"POT-Creation-Date: 2026-12-07 13:35+0000\n"
+"PO-Revision-Date: 2026-12-07 18:23+0200\n"
 "Last-Translator: Besnik Bleta <besnik@programeshqip.org>\n"
 "Language-Team: \n"
 "Language: sq\n"
@@ -93,7 +93,7 @@ msgstr "Fshi nga lista llogarinë e përzgjedhur"
 #: src/account.c:809 src/addressbook.c:426 src/addressbook.c:462
 #: src/addressbook.c:478 src/compose.c:650 src/mainwindow.c:552
 #: src/messageview.c:228 src/plugins/managesieve/sieve_editor.c:96
-#: src/prefs_actions.c:1213 src/prefs_filtering.c:2602
+#: src/prefs_actions.c:1214 src/prefs_filtering.c:2602
 #: src/prefs_template.c:1213
 msgid "_Copy"
 msgstr "_Kopjoje"
@@ -134,12 +134,12 @@ msgstr "Lëvizeni sipër llogarinë e përzgjedhur"
 msgid " _Set as default account "
 msgstr " _Caktojeni si llogari parazgjedhje "
 
-#: src/account.c:845 src/action.c:1408 src/addrduplicates.c:399
+#: src/account.c:845 src/action.c:1450 src/addrduplicates.c:399
 #: src/addrduplicates.c:841 src/addressadd.c:601 src/addressbook.c:420
 #: src/addressbook.c:1466 src/addressbook.c:3301 src/addressbook.c:3353
 #: src/addressbook.c:4222 src/addressbook.c:4227 src/addressbook.c:4343
 #: src/addrindex.c:1804 src/alertpanel.c:139 src/alertpanel.c:203
-#: src/browseldap.c:300 src/compose.c:642 src/compose.c:11067
+#: src/browseldap.c:300 src/compose.c:642 src/compose.c:11120
 #: src/edittags.c:591 src/exphtmldlg.c:193 src/exphtmldlg.c:295
 #: src/expldifdlg.c:323 src/gtk/about.c:922 src/gtk/icon_legend.c:187
 #: src/gtk/pluginwindow.c:396 src/gtk/prefswindow.c:559
@@ -151,7 +151,7 @@ msgstr " _Caktojeni si llogari parazgjedhje "
 #: src/plugins/managesieve/sieve_manager.c:786
 #: src/plugins/pdf_viewer/poppler_viewer.c:1234
 #: src/plugins/pgpcore/sgpgme.c:998 src/prefs_actions.c:1017
-#: src/prefs_actions.c:1022 src/prefs_actions.c:1049 src/prefs_actions.c:1458
+#: src/prefs_actions.c:1022 src/prefs_actions.c:1049 src/prefs_actions.c:1459
 #: src/prefs_filtering.c:2376 src/prefs_filtering.c:2400
 #: src/prefs_filtering.c:2423 src/prefs_matcher.c:2312 src/prefs_template.c:605
 #: src/prefs_template.c:631 src/prefs_template.c:636 src/prefs_themes.c:696
@@ -186,10 +186,10 @@ msgstr "Fshije llogarinë"
 #: src/addressadd.c:299 src/addressbook.c:1512 src/addressbook.c:1520
 #: src/addressbook.c:2998 src/addressbook.c:3011 src/addressbook.c:3025
 #: src/addressbook.c:3032 src/addressbook_foldersel.c:239 src/addrgather.c:555
-#: src/compose.c:3728 src/compose.c:3860 src/compose.c:5180 src/compose.c:5217
-#: src/compose.c:5254 src/compose.c:5297 src/compose.c:5861 src/compose.c:6159
-#: src/compose.c:9628 src/compose.c:10843 src/compose.c:10848
-#: src/compose.c:10922 src/compose.c:11980 src/compose.c:12520
+#: src/compose.c:3781 src/compose.c:3913 src/compose.c:5233 src/compose.c:5270
+#: src/compose.c:5307 src/compose.c:5350 src/compose.c:5914 src/compose.c:6212
+#: src/compose.c:9681 src/compose.c:10896 src/compose.c:10901
+#: src/compose.c:10975 src/compose.c:12033 src/compose.c:12573
 #: src/editaddress.c:172 src/editaddress.c:815 src/editbook.c:196
 #: src/editgroup.c:405 src/editjpilot.c:305 src/editldap_basedn.c:238
 #: src/editldap.c:360 src/edittags.c:234 src/edittags.c:270 src/editvcard.c:203
@@ -226,7 +226,7 @@ msgstr "Fshije llogarinë"
 #: src/plugins/pgpcore/sgpgme.c:1993 src/plugins/rssyl/rssyl_cb_menu.c:189
 #: src/plugins/rssyl/rssyl_cb_menu.c:339
 #: src/plugins/rssyl/rssyl_subscribe_gtk.c:47
-#: src/plugins/vcalendar/vcalendar.c:122 src/plugins/vcalendar/vcalendar.c:1063
+#: src/plugins/vcalendar/vcalendar.c:122 src/plugins/vcalendar/vcalendar.c:1110
 #: src/plugins/vcalendar/vcal_folder.c:2073
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:932 src/prefs_actions.c:230
 #: src/prefs_actions.c:737 src/prefs_actions.c:786 src/prefs_customheader.c:176
@@ -237,9 +237,9 @@ msgstr "Fshije llogarinë"
 #: src/prefs_matcher.c:600 src/prefs_summaries.c:321
 #: src/prefs_summary_column.c:355 src/prefs_summary_open.c:180
 #: src/prefs_template.c:409 src/prefs_template.c:934 src/prefs_template.c:973
-#: src/prefs_themes.c:577 src/send_message.c:300 src/ssl_manager.c:449
-#: src/summaryview.c:1338 src/summaryview.c:4568 src/summaryview.c:5037
-#: src/summaryview.c:5093 src/summaryview.c:5832 src/textview.c:3151
+#: src/prefs_themes.c:577 src/send_message.c:301 src/ssl_manager.c:449
+#: src/summaryview.c:1398 src/summaryview.c:4628 src/summaryview.c:5097
+#: src/summaryview.c:5153 src/summaryview.c:5892 src/textview.c:3151
 #: src/toolbar.c:3110 src/wizard.c:1839
 msgid "_Cancel"
 msgstr "_Anuloje"
@@ -252,9 +252,9 @@ msgstr "_Anuloje"
 #: src/plugins/mailmbox/plugin_gtk.c:336
 #: src/plugins/managesieve/sieve_manager.c:330
 #: src/plugins/rssyl/rssyl_cb_menu.c:189
-#: src/plugins/vcalendar/vcal_folder.c:2074 src/prefs_actions.c:1209
+#: src/plugins/vcalendar/vcal_folder.c:2074 src/prefs_actions.c:1210
 #: src/prefs_customheader.c:695 src/prefs_display_header.c:327
-#: src/prefs_filtering.c:2598 src/prefs_template.c:1209 src/summaryview.c:4568
+#: src/prefs_filtering.c:2598 src/prefs_template.c:1209 src/summaryview.c:4628
 msgid "_Delete"
 msgstr "_Fshije"
 
@@ -268,7 +268,7 @@ msgid "'Get Mail' retrieves mail from the checked accounts"
 msgstr "“Merr Postë” kryen marrjen e postës nga llogaritë që kanë shenjë"
 
 #: src/account.c:1644 src/addrduplicates.c:470 src/addressadd.c:220
-#: src/addressbook.c:126 src/compose.c:7551 src/editaddress.c:1478
+#: src/addressbook.c:126 src/compose.c:7604 src/editaddress.c:1478
 #: src/editaddress.c:1500 src/editaddress.c:1519
 #: src/editaddress_other_attributes_ldap.c:369
 #: src/editaddress_other_attributes_ldap.c:389 src/editbook.c:168
@@ -291,21 +291,21 @@ msgstr "Protokoll"
 msgid "Server"
 msgstr "Shërbyes"
 
-#: src/action.c:381
+#: src/action.c:423
 #, c-format
 msgid "Could not get message file %d"
 msgstr "S’u mor dot kartelë mesazhi %d"
 
-#: src/action.c:419
+#: src/action.c:461
 msgid "Could not get message part."
 msgstr "S’u mor dot pjesë mesazhi."
 
-#: src/action.c:436
+#: src/action.c:478
 #, c-format
 msgid "Can't get part of multipart message: %s"
 msgstr "S’merret dot mesazh me shumë pjesë: %s"
 
-#: src/action.c:608
+#: src/action.c:650
 #, c-format
 msgid ""
 "The selected action cannot be used in the write window\n"
@@ -314,11 +314,11 @@ msgstr ""
 "Veprimi i përzgjedhur s’mund të përdoret në dritare hartimi\n"
 "ngaqë përmban %%f, %%F, %%as ose %%p."
 
-#: src/action.c:729
+#: src/action.c:771
 msgid "There is no filtering action set"
 msgstr "Ende s’ka të ujdisur veprim filtrimi"
 
-#: src/action.c:731
+#: src/action.c:773
 #, c-format
 msgid ""
 "Invalid filtering action(s):\n"
@@ -327,16 +327,19 @@ msgstr ""
 "Veprim(e) i pavlefshëm filtrimi:\n"
 "%s"
 
-#: src/action.c:1000
+#: src/action.c:1042
 #, c-format
 msgid ""
 "Could not fork to execute the following command:\n"
 "%s\n"
 "%s"
 msgstr ""
+"S’u bë dot degëzim për të ekzekutuar urdhrin vijues:\n"
+"%s\n"
+"%s"
 
-#: src/action.c:1002 src/compose.c:5330 src/compose.c:5335 src/compose.c:9793
-#: src/compose.c:9836 src/ldaputil.c:334
+#: src/action.c:1044 src/compose.c:5383 src/compose.c:5388 src/compose.c:9846
+#: src/compose.c:9889 src/ldaputil.c:334
 #: src/plugins/bogofilter/bogofilter.c:868
 #: src/plugins/tnef_parse/tnef_parse.c:76
 #: src/plugins/vcalendar/vcal_folder.c:1859
@@ -346,33 +349,33 @@ msgstr ""
 msgid "Unknown error"
 msgstr "Gabim i panjohur"
 
-#: src/action.c:1223 src/action.c:1397
+#: src/action.c:1265 src/action.c:1439
 msgid "Completed"
 msgstr "Plotësuar"
 
-#: src/action.c:1260
+#: src/action.c:1302
 #, c-format
 msgid "--- Running: %s\n"
 msgstr "--- Në punë: %s\n"
 
-#: src/action.c:1264
+#: src/action.c:1306
 #, c-format
 msgid "--- Ended: %s\n"
 msgstr "--- Përfunduar: %s\n"
 
-#: src/action.c:1307
+#: src/action.c:1349
 msgid "Action's input/output"
 msgstr "Input/output veprimi"
 
-#: src/action.c:1371
+#: src/action.c:1413
 msgid "_Execute"
 msgstr "_Ekzekutoje"
 
-#: src/action.c:1406 src/message_search.c:244 src/summary_search.c:501
+#: src/action.c:1448 src/message_search.c:244 src/summary_search.c:501
 msgid "_Stop"
 msgstr "_Ndale"
 
-#: src/action.c:1648
+#: src/action.c:1690
 #, c-format
 msgid ""
 "Enter the argument for the following action:\n"
@@ -383,11 +386,11 @@ msgstr ""
 "('%%h' do të zëvendësohet me argumentin)\n"
 "  %s"
 
-#: src/action.c:1653
+#: src/action.c:1695
 msgid "Action's hidden user argument"
 msgstr "Argument i fshehur përdoruesi për veprimin"
 
-#: src/action.c:1657
+#: src/action.c:1699
 #, c-format
 msgid ""
 "Enter the argument for the following action:\n"
@@ -398,7 +401,7 @@ msgstr ""
 "('%%u' do të zëvendësohet me argumentin)\n"
 "  %s"
 
-#: src/action.c:1662
+#: src/action.c:1704
 msgid "Action's user argument"
 msgstr "Argument përdoruesi për veprimin"
 
@@ -487,45 +490,45 @@ msgstr ""
 "Doni vërtet të zëvendësohen krejt emrat e atributeve\n"
 "me grupin parazgjedhje?"
 
-#: src/addrcustomattr.c:199 src/compose.c:9911 src/exphtmldlg.c:181
+#: src/addrcustomattr.c:199 src/compose.c:9964 src/exphtmldlg.c:181
 #: src/expldifdlg.c:191 src/expldifdlg.c:247 src/file_checker.c:83
 #: src/file_checker.c:107 src/folderview.c:881 src/folderview.c:1109
 #: src/folderview.c:2550 src/folderview.c:2672 src/inc.c:1674 src/main.c:418
 #: src/mainwindow.c:2901 src/mainwindow.c:2906 src/mainwindow.c:4250
 #: src/message_search.c:335 src/mimeview.c:1882
-#: src/plugins/libravatar/libravatar_prefs.c:179
+#: src/plugins/libravatar/libravatar_prefs.c:185
 #: src/plugins/pgpcore/select-keys.c:722 src/plugins/pgpcore/sgpgme.c:1082
 #: src/plugins/pgpcore/sgpgme.c:1205 src/plugins/pgpcore/sgpgme.c:1938
-#: src/plugins/vcalendar/vcalendar.c:966 src/prefs_migration.c:62
+#: src/plugins/vcalendar/vcalendar.c:1013 src/prefs_migration.c:62
 #: src/prefs_themes.c:508 src/prefs_themes.c:564 src/summary_search.c:797
-#: src/summaryview.c:1338 src/summaryview.c:1944 src/summaryview.c:1992
-#: src/summaryview.c:2029 src/summaryview.c:2077 src/summaryview.c:2111
-#: src/summaryview.c:2145 src/summaryview.c:2179 src/summaryview.c:2209
-#: src/summaryview.c:4282 src/summaryview.c:4328 src/summaryview.c:6099
+#: src/summaryview.c:1398 src/summaryview.c:2004 src/summaryview.c:2052
+#: src/summaryview.c:2089 src/summaryview.c:2137 src/summaryview.c:2171
+#: src/summaryview.c:2205 src/summaryview.c:2239 src/summaryview.c:2269
+#: src/summaryview.c:4342 src/summaryview.c:4388 src/summaryview.c:6159
 #: src/toolbar.c:3090
 msgid "_No"
 msgstr "_Jo"
 
-#: src/addrcustomattr.c:199 src/compose.c:9911 src/compose.c:12520
+#: src/addrcustomattr.c:199 src/compose.c:9964 src/compose.c:12573
 #: src/exphtmldlg.c:181 src/expldifdlg.c:191 src/expldifdlg.c:247
 #: src/file_checker.c:83 src/file_checker.c:107 src/folderview.c:881
 #: src/folderview.c:1109 src/folderview.c:2550 src/folderview.c:2672
 #: src/inc.c:1674 src/main.c:418 src/mainwindow.c:2901 src/mainwindow.c:2906
 #: src/message_search.c:335 src/mimeview.c:1883
-#: src/plugins/libravatar/libravatar_prefs.c:179
+#: src/plugins/libravatar/libravatar_prefs.c:185
 #: src/plugins/pgpcore/select-keys.c:722 src/plugins/pgpcore/sgpgme.c:1082
 #: src/plugins/pgpcore/sgpgme.c:1205 src/plugins/vcalendar/vcalendar.c:123
-#: src/plugins/vcalendar/vcalendar.c:966 src/prefs_migration.c:62
+#: src/plugins/vcalendar/vcalendar.c:1013 src/prefs_migration.c:62
 #: src/prefs_themes.c:508 src/prefs_themes.c:564 src/summary_search.c:797
-#: src/summaryview.c:1338 src/summaryview.c:1944 src/summaryview.c:1992
-#: src/summaryview.c:2029 src/summaryview.c:2077 src/summaryview.c:2111
-#: src/summaryview.c:2145 src/summaryview.c:2179 src/summaryview.c:2209
-#: src/summaryview.c:4282 src/summaryview.c:4328 src/summaryview.c:5093
-#: src/summaryview.c:6099 src/toolbar.c:3090
+#: src/summaryview.c:1398 src/summaryview.c:2004 src/summaryview.c:2052
+#: src/summaryview.c:2089 src/summaryview.c:2137 src/summaryview.c:2171
+#: src/summaryview.c:2205 src/summaryview.c:2239 src/summaryview.c:2269
+#: src/summaryview.c:4342 src/summaryview.c:4388 src/summaryview.c:5153
+#: src/summaryview.c:6159 src/toolbar.c:3090
 msgid "_Yes"
 msgstr "_Po"
 
-#: src/addrcustomattr.c:219 src/edittags.c:298 src/prefs_actions.c:1210
+#: src/addrcustomattr.c:219 src/edittags.c:298 src/prefs_actions.c:1211
 #: src/prefs_filtering.c:2599 src/prefs_template.c:1210
 msgid "Delete _all"
 msgstr "Fshiji _krejt"
@@ -560,7 +563,7 @@ msgstr "_Shto"
 
 #: src/addrcustomattr.c:497 src/addressadd.c:300
 #: src/addressbook_foldersel.c:240 src/addrgather.c:556 src/alertpanel.c:382
-#: src/compose.c:9629 src/editaddress.c:172 src/editaddress.c:816
+#: src/compose.c:9682 src/editaddress.c:172 src/editaddress.c:816
 #: src/editbook.c:197 src/editgroup.c:406 src/editjpilot.c:306
 #: src/editldap_basedn.c:239 src/editldap.c:361 src/editvcard.c:204
 #: src/export.c:175 src/foldersel.c:352 src/grouplistdialog.c:243
@@ -739,7 +742,7 @@ msgstr "Pr_ije"
 
 #: src/addressbook.c:427 src/addressbook.c:463 src/addressbook.c:479
 #: src/compose.c:651 src/plugins/managesieve/sieve_editor.c:97
-#: src/prefs_actions.c:1214 src/prefs_filtering.c:2603
+#: src/prefs_actions.c:1215 src/prefs_filtering.c:2603
 #: src/prefs_template.c:1214
 msgid "_Paste"
 msgstr "_Ngjite"
@@ -1186,20 +1189,20 @@ msgstr "Përditësim adrese(ash)"
 msgid "Update failed. Changes not written to Directory."
 msgstr "Përditësimi dështoi. Ndryshime jo të shkruara në Drejtori."
 
-#: src/alertpanel.c:154 src/compose.c:9911 src/compose.c:11066
+#: src/alertpanel.c:154 src/compose.c:9964 src/compose.c:11119
 #: src/mimeview.c:1929 src/plugins/pgpcore/sgpgme.c:1874
 #: src/plugins/pgpcore/sgpgme.c:1991
 msgid "Notice"
 msgstr "Njoftim"
 
-#: src/alertpanel.c:167 src/compose.c:5893 src/compose.c:6471
-#: src/compose.c:12520 src/file_checker.c:83 src/file_checker.c:107
+#: src/alertpanel.c:167 src/compose.c:5946 src/compose.c:6524
+#: src/compose.c:12573 src/file_checker.c:83 src/file_checker.c:107
 #: src/messageview.c:856 src/mimeview.c:1946 src/plugins/pgpcore/sgpgme.c:994
-#: src/plugins/vcalendar/vcalendar.c:122 src/summaryview.c:5093
+#: src/plugins/vcalendar/vcalendar.c:122 src/summaryview.c:5153
 msgid "Warning"
 msgstr "Kujdes"
 
-#: src/alertpanel.c:180 src/alertpanel.c:203 src/compose.c:5861 src/inc.c:733
+#: src/alertpanel.c:180 src/alertpanel.c:203 src/compose.c:5914 src/inc.c:733
 #: src/plugins/pgpcore/sgpgme.c:344 src/plugins/pgpcore/sgpgme.c:499
 msgid "Error"
 msgstr "Gabim"
@@ -1419,28 +1422,24 @@ msgid "Certificate issuer is not a CA"
 msgstr "Lëshuesi i dëshmisë s’është AD"
 
 #: src/common/ssl_certificate.c:653
-#, fuzzy
 msgid "Certificate signature is invalid"
-msgstr "Dëshmia TLS është e pavlefshme"
+msgstr "Nënshkrimi i dëshmisë është i pavlefshëm"
 
 #: src/common/ssl_certificate.c:655
 msgid "Certificate uses an insecure algorithm"
-msgstr ""
+msgstr "Dëshmia përdoru një algoritëm të pasiguruar"
 
 #: src/common/ssl_certificate.c:657
-#, fuzzy
 msgid "Certificate has expired"
-msgstr "Dëshmia TLS ka skaduar"
+msgstr "Dëshmia ka skaduar"
 
 #: src/common/ssl_certificate.c:659
-#, fuzzy
 msgid "Certificate is not yet valid"
-msgstr "Dëshmia TLS është e pavlefshme"
+msgstr "Dëshmia s’është ende e vlefshme"
 
 #: src/common/ssl_certificate.c:663
-#, fuzzy
 msgid "Certificate is not trusted"
-msgstr "Dëshmi për dërgim"
+msgstr "Dëshmia nuk besohet"
 
 #: src/common/ssl_certificate.c:894
 #, c-format
@@ -1508,212 +1507,212 @@ msgstr "%d.%02dMiB"
 msgid "%.2fGiB"
 msgstr "%.2fGiB"
 
-#: src/common/utils.c:4153
+#: src/common/utils.c:4159
 msgctxt "Complete day name for use by strftime"
 msgid "Sunday"
 msgstr "E diel"
 
-#: src/common/utils.c:4154
+#: src/common/utils.c:4160
 msgctxt "Complete day name for use by strftime"
 msgid "Monday"
 msgstr "E hënë"
 
-#: src/common/utils.c:4155
+#: src/common/utils.c:4161
 msgctxt "Complete day name for use by strftime"
 msgid "Tuesday"
 msgstr "E martë"
 
-#: src/common/utils.c:4156
+#: src/common/utils.c:4162
 msgctxt "Complete day name for use by strftime"
 msgid "Wednesday"
 msgstr "E mërkurë"
 
-#: src/common/utils.c:4157
+#: src/common/utils.c:4163
 msgctxt "Complete day name for use by strftime"
 msgid "Thursday"
 msgstr "E enjte"
 
-#: src/common/utils.c:4158
+#: src/common/utils.c:4164
 msgctxt "Complete day name for use by strftime"
 msgid "Friday"
 msgstr "E premte"
 
-#: src/common/utils.c:4159
+#: src/common/utils.c:4165
 msgctxt "Complete day name for use by strftime"
 msgid "Saturday"
 msgstr "E shtunë"
 
-#: src/common/utils.c:4161
+#: src/common/utils.c:4167
 msgctxt "Complete month name for use by strftime"
 msgid "January"
 msgstr "Janar"
 
-#: src/common/utils.c:4162
+#: src/common/utils.c:4168
 msgctxt "Complete month name for use by strftime"
 msgid "February"
 msgstr "Shkurt"
 
-#: src/common/utils.c:4163
+#: src/common/utils.c:4169
 msgctxt "Complete month name for use by strftime"
 msgid "March"
 msgstr "Mars"
 
-#: src/common/utils.c:4164
+#: src/common/utils.c:4170
 msgctxt "Complete month name for use by strftime"
 msgid "April"
 msgstr "Prill"
 
-#: src/common/utils.c:4165
+#: src/common/utils.c:4171
 msgctxt "Complete month name for use by strftime"
 msgid "May"
 msgstr "Maj"
 
-#: src/common/utils.c:4166
+#: src/common/utils.c:4172
 msgctxt "Complete month name for use by strftime"
 msgid "June"
 msgstr "Qershor"
 
-#: src/common/utils.c:4167
+#: src/common/utils.c:4173
 msgctxt "Complete month name for use by strftime"
 msgid "July"
 msgstr "Korrik"
 
-#: src/common/utils.c:4168
+#: src/common/utils.c:4174
 msgctxt "Complete month name for use by strftime"
 msgid "August"
 msgstr "Gusht"
 
-#: src/common/utils.c:4169
+#: src/common/utils.c:4175
 msgctxt "Complete month name for use by strftime"
 msgid "September"
 msgstr "Shtator"
 
-#: src/common/utils.c:4170
+#: src/common/utils.c:4176
 msgctxt "Complete month name for use by strftime"
 msgid "October"
 msgstr "Tetor"
 
-#: src/common/utils.c:4171
+#: src/common/utils.c:4177
 msgctxt "Complete month name for use by strftime"
 msgid "November"
 msgstr "Nëntor"
 
-#: src/common/utils.c:4172
+#: src/common/utils.c:4178
 msgctxt "Complete month name for use by strftime"
 msgid "December"
 msgstr "Dhjetor"
 
-#: src/common/utils.c:4174
+#: src/common/utils.c:4180
 msgctxt "Abbr. day name for use by strftime"
 msgid "Sun"
 msgstr "Die"
 
-#: src/common/utils.c:4175
+#: src/common/utils.c:4181
 msgctxt "Abbr. day name for use by strftime"
 msgid "Mon"
 msgstr "Hën"
 
-#: src/common/utils.c:4176
+#: src/common/utils.c:4182
 msgctxt "Abbr. day name for use by strftime"
 msgid "Tue"
 msgstr "Mar"
 
-#: src/common/utils.c:4177
+#: src/common/utils.c:4183
 msgctxt "Abbr. day name for use by strftime"
 msgid "Wed"
 msgstr "Mër"
 
-#: src/common/utils.c:4178
+#: src/common/utils.c:4184
 msgctxt "Abbr. day name for use by strftime"
 msgid "Thu"
 msgstr "Enj"
 
-#: src/common/utils.c:4179
+#: src/common/utils.c:4185
 msgctxt "Abbr. day name for use by strftime"
 msgid "Fri"
 msgstr "Pre"
 
-#: src/common/utils.c:4180
+#: src/common/utils.c:4186
 msgctxt "Abbr. day name for use by strftime"
 msgid "Sat"
 msgstr "Sht"
 
-#: src/common/utils.c:4182
+#: src/common/utils.c:4188
 msgctxt "Abbr. month name for use by strftime"
 msgid "Jan"
 msgstr "Jan"
 
-#: src/common/utils.c:4183
+#: src/common/utils.c:4189
 msgctxt "Abbr. month name for use by strftime"
 msgid "Feb"
 msgstr "Shk"
 
-#: src/common/utils.c:4184
+#: src/common/utils.c:4190
 msgctxt "Abbr. month name for use by strftime"
 msgid "Mar"
 msgstr "Mar"
 
-#: src/common/utils.c:4185
+#: src/common/utils.c:4191
 msgctxt "Abbr. month name for use by strftime"
 msgid "Apr"
 msgstr "Pri"
 
-#: src/common/utils.c:4186
+#: src/common/utils.c:4192
 msgctxt "Abbr. month name for use by strftime"
 msgid "May"
 msgstr "Maj"
 
-#: src/common/utils.c:4187
+#: src/common/utils.c:4193
 msgctxt "Abbr. month name for use by strftime"
 msgid "Jun"
 msgstr "Qer"
 
-#: src/common/utils.c:4188
+#: src/common/utils.c:4194
 msgctxt "Abbr. month name for use by strftime"
 msgid "Jul"
 msgstr "Kor"
 
-#: src/common/utils.c:4189
+#: src/common/utils.c:4195
 msgctxt "Abbr. month name for use by strftime"
 msgid "Aug"
 msgstr "Gus"
 
-#: src/common/utils.c:4190
+#: src/common/utils.c:4196
 msgctxt "Abbr. month name for use by strftime"
 msgid "Sep"
 msgstr "Sht"
 
-#: src/common/utils.c:4191
+#: src/common/utils.c:4197
 msgctxt "Abbr. month name for use by strftime"
 msgid "Oct"
 msgstr "Tet"
 
-#: src/common/utils.c:4192
+#: src/common/utils.c:4198
 msgctxt "Abbr. month name for use by strftime"
 msgid "Nov"
 msgstr "Nën"
 
-#: src/common/utils.c:4193
+#: src/common/utils.c:4199
 msgctxt "Abbr. month name for use by strftime"
 msgid "Dec"
 msgstr "Dhj"
 
-#: src/common/utils.c:4204
+#: src/common/utils.c:4210
 msgctxt "For use by strftime (morning)"
 msgid "AM"
 msgstr "AM"
 
-#: src/common/utils.c:4205
+#: src/common/utils.c:4211
 msgctxt "For use by strftime (afternoon)"
 msgid "PM"
 msgstr "PM"
 
-#: src/common/utils.c:4206
+#: src/common/utils.c:4212
 msgctxt "For use by strftime (morning, lowercase)"
 msgid "am"
 msgstr "am"
 
-#: src/common/utils.c:4207
+#: src/common/utils.c:4213
 msgctxt "For use by strftime (afternoon, lowercase)"
 msgid "pm"
 msgstr "pm"
@@ -1748,9 +1747,8 @@ msgid "_Properties..."
 msgstr "_Veti…"
 
 #: src/compose.c:611
-#, fuzzy
 msgid "_Open..."
-msgstr "_Hap"
+msgstr "_Hapni…"
 
 #: src/compose.c:620 src/mainwindow.c:520 src/messageview.c:214
 msgid "_Message"
@@ -1805,7 +1803,7 @@ msgid "_Redo"
 msgstr "_Ribëje"
 
 #: src/compose.c:649 src/plugins/managesieve/sieve_editor.c:95
-#: src/prefs_actions.c:1212 src/prefs_filtering.c:2601
+#: src/prefs_actions.c:1213 src/prefs_filtering.c:2601
 #: src/prefs_template.c:1212
 msgid "Cu_t"
 msgstr "_Prije"
@@ -1932,7 +1930,6 @@ msgid "_Priority"
 msgstr "_Përparësi"
 
 #: src/compose.c:704
-#, fuzzy
 msgid "_Character encoding"
 msgstr "_Kodim shkronjash"
 
@@ -2021,12 +2018,12 @@ msgid "_Normal"
 msgstr "_Normale"
 
 #: src/compose.c:745 src/mainwindow.c:669 src/messageview.c:305
-#: src/summaryview.c:430
+#: src/summaryview.c:435
 msgid "_All"
 msgstr "_Krejt"
 
 #: src/compose.c:746 src/mainwindow.c:670 src/messageview.c:306
-#: src/summaryview.c:431
+#: src/summaryview.c:436
 msgid "_Sender"
 msgstr "_Dërgues"
 
@@ -2074,92 +2071,124 @@ msgstr "Greke (ISO-8859-_7)"
 msgid "Turkish (ISO-8859-_9)"
 msgstr "Turke (ISO-8859-_9)"
 
-#: src/compose.c:1057
+#: src/compose.c:1062
 msgid "New message From format error."
 msgstr "Gabim formati për “Mesazh i ri Nga”."
 
-#: src/compose.c:1153
+#: src/compose.c:1158
 msgid "New message subject format error."
 msgstr "Gabim formati për subjekt mesazhi."
 
-#: src/compose.c:1185 src/quote_fmt.c:565
+#: src/compose.c:1190 src/quote_fmt.c:565
 #, c-format
 msgid "The body of the \"New message\" template has an error at line %d."
 msgstr "Lënda e gjedhes për “Mesazh i ri” ka një gabim në rreshtin %d."
 
-#: src/compose.c:1454
+#: src/compose.c:1459
 msgid "Unable to reply. The original email probably doesn't exist."
 msgstr "S’arrihet të përgjigjet. Email-i origjinal ka gjasa s’ekziston."
 
-#: src/compose.c:1639 src/quote_fmt.c:582
+#: src/compose.c:1644 src/quote_fmt.c:582
 msgid ""
 "The \"From\" field of the \"Reply\" template contains an invalid email "
 "address."
 msgstr ""
 "Fusha “Nga” e gjedhes “Përgjigjuni” përmban një adresë email të pavlefshme."
 
-#: src/compose.c:1688 src/quote_fmt.c:585
+#: src/compose.c:1693 src/quote_fmt.c:585
 #, c-format
 msgid "The body of the \"Reply\" template has an error at line %d."
 msgstr "Lënda e gjedhes për “Përgjigjuni” ka një gabim në rreshtin %d."
 
-#: src/compose.c:1838 src/compose.c:2041 src/quote_fmt.c:602
+#: src/compose.c:1843 src/compose.c:2046 src/quote_fmt.c:602
 msgid ""
 "The \"From\" field of the \"Forward\" template contains an invalid email "
 "address."
 msgstr ""
 "Fusha “Nga” e gjedhes “Përcille” përmban një adresë email të pavlefshme."
 
-#: src/compose.c:1899 src/quote_fmt.c:605
+#: src/compose.c:1904 src/quote_fmt.c:605
 #, c-format
 msgid "The body of the \"Forward\" template has an error at line %d."
 msgstr "Lënda e gjedhes për “Përcille” ka një gabim në rreshtin %d."
 
-#: src/compose.c:2085
+#: src/compose.c:2090
 msgid "Fw: multiple emails"
 msgstr "Pc: shumë email-e"
 
-#: src/compose.c:2607
+#: src/compose.c:2612
 #, c-format
 msgid "The body of the \"Redirect\" template has an error at line %d."
 msgstr "Lënda e gjedhes për “Ridrejtojeni” ka një gabim në rreshtin %d."
 
-#: src/compose.c:2681 src/gtk/headers.h:14
+#: src/compose.c:2686 src/gtk/headers.h:14
 msgid "Cc:"
 msgstr "Cc:"
 
-#: src/compose.c:2684 src/gtk/headers.h:15
+#: src/compose.c:2689 src/gtk/headers.h:15
 msgid "Bcc:"
 msgstr "Bcc:"
 
-#: src/compose.c:2687 src/gtk/headers.h:12
+#: src/compose.c:2692 src/gtk/headers.h:12
 msgid "Reply-To:"
 msgstr "Përgjigjuni-Për:"
 
-#: src/compose.c:2690 src/compose.c:5079 src/compose.c:5081
+#: src/compose.c:2695 src/compose.c:5132 src/compose.c:5134
 #: src/gtk/headers.h:33
 msgid "Newsgroups:"
 msgstr "Grupe lajmesh:"
 
-#: src/compose.c:2693 src/gtk/headers.h:34
+#: src/compose.c:2698 src/gtk/headers.h:34
 msgid "Followup-To:"
 msgstr "Vazhdojeni-Te:"
 
-#: src/compose.c:2696 src/gtk/headers.h:17
+#: src/compose.c:2701 src/gtk/headers.h:17
 msgid "In-Reply-To:"
 msgstr "Si-Përgjigje-Për:"
 
-#: src/compose.c:2700 src/compose.c:5076 src/compose.c:5084
+#: src/compose.c:2705 src/compose.c:5129 src/compose.c:5137
 #: src/gtk/headers.h:13 src/summary_search.c:429
 msgid "To:"
 msgstr "Për:"
 
-#: src/compose.c:2889
+#: src/compose.c:2826
+#, fuzzy
+msgid "insert:"
+msgstr "Futni"
+
+#: src/compose.c:2831
+#, fuzzy
+msgid "attach:"
+msgstr "bashkëngjit"
+
+#: src/compose.c:2834
+#, c-format
+msgid ""
+"The mailto: link given on the command line asks to use these local files:\n"
+"\n"
+"%s\n"
+"Use them in the new message?"
+msgstr ""
+
+#: src/compose.c:2838
+msgid "Local files in mailto: link"
+msgstr ""
+
+#: src/compose.c:2839
+#, fuzzy
+msgid "_Don't use"
+msgstr "_Mos e ruaj"
+
+#: src/compose.c:2839
+msgid "_Use"
+msgstr ""
+
+#: src/compose.c:2942
 msgid "Couldn't attach a file (charset conversion failed)."
 msgstr ""
 "S’u bashkëngjit dot një kartelë (dështoi shndërrimi i grupit të shkronjave)"
 
-#: src/compose.c:2895 src/compose.c:11064
+#: src/compose.c:2948 src/compose.c:11117
 #, c-format
 msgid ""
 "The following file has been attached: \n"
@@ -2174,16 +2203,16 @@ msgstr[1] ""
 "Janë bashkëngjitur kartelat vijuese: \n"
 "%s"
 
-#: src/compose.c:3174
+#: src/compose.c:3227
 msgid "The \"Quotation mark\" of the template is invalid."
 msgstr "“Pikëpyetja” e gjedhes është e pavlefshme."
 
-#: src/compose.c:3707
+#: src/compose.c:3760
 #, c-format
 msgid "Could not get size of file '%s'."
 msgstr "S’u mor dot madhësia e kartelës “%s”."
 
-#: src/compose.c:3725
+#: src/compose.c:3778
 #, c-format
 msgid ""
 "You are about to insert a file of %s in the message body. Are you sure you "
@@ -2192,57 +2221,57 @@ msgstr ""
 "Ju ndan një hap nga futja te lënda e mesazhit e një kartele prej %s. Jeni i "
 "sigurt se doni të bëhet kjo?"
 
-#: src/compose.c:3728 src/plugins/pgpcore/sgpgme.c:1895
+#: src/compose.c:3781 src/plugins/pgpcore/sgpgme.c:1895
 msgid "Are you sure?"
 msgstr "Jeni i sigurt?"
 
-#: src/compose.c:3729 src/compose.c:10922 src/compose.c:11980
+#: src/compose.c:3782 src/compose.c:10975 src/compose.c:12033
 msgid "_Insert"
 msgstr "_Futni"
 
-#: src/compose.c:3858
+#: src/compose.c:3911
 #, c-format
 msgid "File %s is empty."
 msgstr "Kartela %s është e zbrazët."
 
-#: src/compose.c:3859
+#: src/compose.c:3912
 msgid "Empty file"
 msgstr "Kartelë e zbrazët"
 
-#: src/compose.c:3860
+#: src/compose.c:3913
 msgid "_Attach anyway"
 msgstr "_Bashkëngjite, sido qoftë"
 
-#: src/compose.c:3869
+#: src/compose.c:3922
 #, c-format
 msgid "Can't read %s."
 msgstr "S’lexohet dot %s."
 
-#: src/compose.c:3896
+#: src/compose.c:3949
 #, c-format
 msgid "Message: %s"
 msgstr "Mesazh: %s"
 
-#: src/compose.c:4920 src/plugins/managesieve/sieve_editor.c:701
+#: src/compose.c:4973 src/plugins/managesieve/sieve_editor.c:701
 #: src/plugins/python/composewindowtype.c:498
 msgid " [Edited]"
 msgstr " [I përpunuar]"
 
-#: src/compose.c:4927 src/plugins/python/composewindowtype.c:501
+#: src/compose.c:4980 src/plugins/python/composewindowtype.c:501
 #, c-format
 msgid "%s - Write message%s"
 msgstr "%s - Shkruani mesazh%s"
 
-#: src/compose.c:4930 src/plugins/python/composewindowtype.c:504
+#: src/compose.c:4983 src/plugins/python/composewindowtype.c:504
 #, c-format
 msgid "[no subject] - Write message%s"
 msgstr "[pa subjekt] - Shkruani mesazh%s"
 
-#: src/compose.c:4932 src/plugins/python/composewindowtype.c:492
+#: src/compose.c:4985 src/plugins/python/composewindowtype.c:492
 msgid "Write message"
 msgstr "Shkruani mesazh"
 
-#: src/compose.c:4959 src/messageview.c:886
+#: src/compose.c:5012 src/messageview.c:886
 msgid ""
 "Account for sending mail is not specified.\n"
 "Please select a mail account before sending."
@@ -2250,63 +2279,63 @@ msgstr ""
 "S’është përcaktuar llogari për dërgim email-esh.\n"
 "Ju lutemi, përzgjidhni një llogari email para dërgimit."
 
-#: src/compose.c:5176 src/compose.c:5213
+#: src/compose.c:5229 src/compose.c:5266
 #, c-format
 msgid "The only recipient is the default '%s' address. Send anyway?"
 msgstr ""
 "Marrësi i vetëm është adresa parazgjedhje “%s”. Të dërgohet sido qoftë?"
 
-#: src/compose.c:5178 src/compose.c:5215 src/compose.c:5253 src/compose.c:5296
+#: src/compose.c:5231 src/compose.c:5268 src/compose.c:5306 src/compose.c:5349
 #: src/toolbar.c:496 src/toolbar.c:529
 msgid "Send"
 msgstr "Dërgoje"
 
-#: src/compose.c:5180 src/compose.c:5217 src/compose.c:5254 src/compose.c:5297
-#: src/compose.c:5862 src/folderview.c:2562 src/messageview.c:857
+#: src/compose.c:5233 src/compose.c:5270 src/compose.c:5307 src/compose.c:5350
+#: src/compose.c:5915 src/folderview.c:2562 src/messageview.c:857
 #: src/plugins/attachwarner/attachwarner.c:226
 #: src/plugins/keyword_warner/keyword_warner.c:197 src/toolbar.c:3110
 msgid "_Send"
 msgstr "_Dërgoje"
 
-#: src/compose.c:5234
+#: src/compose.c:5287
 msgid "Recipient is not specified."
 msgstr "S’është treguar marrës."
 
-#: src/compose.c:5249
+#: src/compose.c:5302
 #, c-format
 msgid "Subject is empty. %s"
 msgstr "Subjekti është i zbrazët. %s"
 
-#: src/compose.c:5250 src/compose.c:5293
+#: src/compose.c:5303 src/compose.c:5346
 #: src/plugins/attachwarner/attachwarner.c:223
 #: src/plugins/keyword_warner/keyword_warner.c:194
 msgid "Send it anyway?"
 msgstr "Të dërgohet, sido qoftë?"
 
-#: src/compose.c:5251 src/compose.c:5294
+#: src/compose.c:5304 src/compose.c:5347
 #: src/plugins/attachwarner/attachwarner.c:223
 #: src/plugins/keyword_warner/keyword_warner.c:194
 msgid "Queue it anyway?"
 msgstr "Të vihet në radhë, sido qoftë?"
 
-#: src/compose.c:5253 src/compose.c:5296 src/toolbar.c:530
+#: src/compose.c:5306 src/compose.c:5349 src/toolbar.c:530
 msgid "Send later"
 msgstr "Dërgoje më vonë"
 
-#: src/compose.c:5254 src/compose.c:5297
+#: src/compose.c:5307 src/compose.c:5350
 msgid "_Queue"
 msgstr "Vëre Në _Radhë"
 
-#: src/compose.c:5292
+#: src/compose.c:5345
 #, c-format
 msgid "Sending to %d recipients. %s"
 msgstr "Po dërgohet për %d marrës. %s"
 
-#: src/compose.c:5321
+#: src/compose.c:5374
 msgid "Could not queue message."
 msgstr "Mesazhi s’u vu dot në radhë."
 
-#: src/compose.c:5324
+#: src/compose.c:5377
 #, c-format
 msgid ""
 "Could not queue message:\n"
@@ -2317,7 +2346,7 @@ msgstr ""
 "\n"
 "%s."
 
-#: src/compose.c:5328
+#: src/compose.c:5381
 #, c-format
 msgid ""
 "Could not queue message for sending:\n"
@@ -2328,7 +2357,7 @@ msgstr ""
 "\n"
 "Dështoi nënshkrimi: %s"
 
-#: src/compose.c:5333
+#: src/compose.c:5386
 #, c-format
 msgid ""
 "Could not queue message for sending:\n"
@@ -2339,7 +2368,7 @@ msgstr ""
 "\n"
 "Dështoi fshehtëzimi: %s"
 
-#: src/compose.c:5338
+#: src/compose.c:5391
 msgid ""
 "Could not queue message for sending:\n"
 "\n"
@@ -2349,7 +2378,7 @@ msgstr ""
 "\n"
 "Dështoi shndërrimi i shkronjave."
 
-#: src/compose.c:5342
+#: src/compose.c:5395
 msgid ""
 "Could not queue message for sending:\n"
 "\n"
@@ -2359,7 +2388,7 @@ msgstr ""
 "\n"
 "S’u mor dot kyç fshehtëzimi për marrësin."
 
-#: src/compose.c:5405 src/compose.c:5465
+#: src/compose.c:5458 src/compose.c:5518
 msgid ""
 "The message was queued but could not be sent.\n"
 "Use \"Send queued messages\" from the main window to retry."
@@ -2368,7 +2397,7 @@ msgstr ""
 "Që të riprovohet, përdorni “Dërgo mesazhe në radhë”, që nga dritarja "
 "kryesore."
 
-#: src/compose.c:5461
+#: src/compose.c:5514
 #, c-format
 msgid ""
 "%s\n"
@@ -2378,7 +2407,7 @@ msgstr ""
 "Mund të riprovoni ta “Dërgoni”, ose ta vini mesazhin në radhë përmes "
 "“Dërgoje më vonë”"
 
-#: src/compose.c:5858
+#: src/compose.c:5911
 #, c-format
 msgid ""
 "Can't convert the character encoding of the message \n"
@@ -2389,7 +2418,7 @@ msgstr ""
 "në shkronjat e treguara %s.\n"
 "Të dërgohet si %s?"
 
-#: src/compose.c:5890
+#: src/compose.c:5943
 #, c-format
 msgid ""
 "Line %d exceeds the line length limit (998 bytes).\n"
@@ -2398,81 +2427,81 @@ msgstr ""
 "Rreshti %d tejkalon kufi gjatësish rreshtash (998 bajte).\n"
 "Lënda e mesazhit mund të dëmtohet gjatë rrugës për te marrësi."
 
-#: src/compose.c:5893
+#: src/compose.c:5946
 msgid "Send safely"
 msgstr "Dërgoje të siguruar"
 
-#: src/compose.c:5893
+#: src/compose.c:5946
 msgid "Send as-is"
 msgstr "Dërgoje siç është"
 
-#: src/compose.c:6158
+#: src/compose.c:6211
 msgid "Encryption warning"
 msgstr "Sinjalizim fshehtëzimi"
 
-#: src/compose.c:6159
+#: src/compose.c:6212
 msgid "C_ontinue"
 msgstr "_Vazhdo"
 
-#: src/compose.c:6207
+#: src/compose.c:6260
 msgid "No account for sending mails available!"
 msgstr "S’ka llogari për dërgim email-esh!"
 
-#: src/compose.c:6216
+#: src/compose.c:6269
 msgid "Selected account isn't NNTP: Posting is impossible."
 msgstr "Llogaria e përzgjedhur s’është NNTP: Postimi është i pamundur."
 
-#: src/compose.c:6470
+#: src/compose.c:6523
 #, c-format
 msgid "Attachment %s doesn't exist anymore. Ignore?"
 msgstr "Bashkëngjitja %s s’ekziston më. Të shpërfillet?"
 
-#: src/compose.c:6472
+#: src/compose.c:6525
 msgid "Cancel drafting"
 msgstr "Anulo skicimin"
 
-#: src/compose.c:6472 src/mainwindow.c:660 src/toolbar.c:279 src/toolbar.c:2604
+#: src/compose.c:6525 src/mainwindow.c:660 src/toolbar.c:279 src/toolbar.c:2604
 msgid "Cancel sending"
 msgstr "Anuloje dërgimin"
 
-#: src/compose.c:6473
+#: src/compose.c:6526
 msgid "Ignore attachment"
 msgstr "Shpërfille bashkëngjitjen"
 
-#: src/compose.c:6529
+#: src/compose.c:6582
 #, c-format
 msgid "Original %s part"
 msgstr "Pjesa origjinale %s"
 
-#: src/compose.c:7133
+#: src/compose.c:7186
 msgid "Add to address _book"
 msgstr "Shtoje te _libër adresash"
 
-#: src/compose.c:7290 src/compose.c:12140
+#: src/compose.c:7343 src/compose.c:12193
 msgid "Delete entry contents"
 msgstr "Fshi lëndë zëri"
 
-#: src/compose.c:7294 src/plugins/vcalendar/vcal_meeting_gtk.c:303
+#: src/compose.c:7347 src/plugins/vcalendar/vcal_meeting_gtk.c:303
 msgid "Use <tab> to autocomplete from addressbook"
 msgstr "Për vetëplotësim nga libri i adresave përdorni tastin <tab>"
 
-#: src/compose.c:7539
+#: src/compose.c:7592
 msgid "Mime type"
 msgstr "Lloj MIME"
 
-#: src/compose.c:7545 src/mimeview.c:316
+#: src/compose.c:7598 src/mimeview.c:316
 #: src/plugins/att_remover/att_remover.c:302
 #: src/plugins/pgpcore/select-keys.c:460 src/prefs_matcher.c:670
 #: src/prefs_summaries.c:700 src/prefs_summary_column.c:84
-#: src/summaryview.c:469
+#: src/summaryview.c:474
 msgid "Size"
 msgstr "Madhësi"
 
-#: src/compose.c:7605
+#: src/compose.c:7658
 msgid "Save Message to "
 msgstr "Ruaje Mesazhin te "
 
-#: src/compose.c:7638 src/editjpilot.c:277 src/editldap.c:512
+#: src/compose.c:7691 src/editjpilot.c:277 src/editldap.c:512
 #: src/editvcard.c:193 src/export.c:161 src/import.c:164 src/importmutt.c:240
 #: src/importpine.c:239 src/plugins/archive/archiver_gtk.c:1128
 #: src/plugins/bogofilter/bogofilter_gtk.c:213
@@ -2483,27 +2512,27 @@ msgstr "Ruaje Mesazhin te "
 msgid "_Browse"
 msgstr "_Shfletoni"
 
-#: src/compose.c:7654 src/procmsg.c:1175
+#: src/compose.c:7707 src/procmsg.c:1175
 msgid "Select the folder where you want to save the sent message"
 msgstr "Përzgjidhni dosjen ku doni të ruhet mesazhi i dërguar"
 
-#: src/compose.c:8108
+#: src/compose.c:8161
 msgid "Hea_der"
 msgstr "_Krye"
 
-#: src/compose.c:8113
+#: src/compose.c:8166
 msgid "_Attachments"
 msgstr "_Bashkëngjitje"
 
-#: src/compose.c:8127
+#: src/compose.c:8180
 msgid "Othe_rs"
 msgstr "Të _tjera"
 
-#: src/compose.c:8142
+#: src/compose.c:8195
 msgid "S_ubject:"
 msgstr "Subjekt:"
 
-#: src/compose.c:8367
+#: src/compose.c:8420
 #, c-format
 msgid ""
 "Spell checker could not be started.\n"
@@ -2512,19 +2541,19 @@ msgstr ""
 "S’u nis dot kontrollor drejtshkrimi.\n"
 "%s"
 
-#: src/compose.c:8513
+#: src/compose.c:8566
 msgid "_From:"
 msgstr "_Prej:"
 
-#: src/compose.c:8521
+#: src/compose.c:8574
 msgid "Account to use for this email"
 msgstr "Llogari për t’u përdorur për këtë email"
 
-#: src/compose.c:8523
+#: src/compose.c:8576
 msgid "Sender address to be used"
 msgstr "Adresë dërguesi për t’u përdorur"
 
-#: src/compose.c:8705
+#: src/compose.c:8758
 #, c-format
 msgid ""
 "The privacy system '%s' cannot be loaded. You will not be able to sign or "
@@ -2533,50 +2562,50 @@ msgstr ""
 "Sistemi i privatësisë “%s”' s’ngarkohet dot. S’do të jeni në gjendje të "
 "nënshkruani, ose fshehtëzoni këtë mesazh."
 
-#: src/compose.c:8816 src/plugins/archive/archiver_gtk.c:1235
+#: src/compose.c:8869 src/plugins/archive/archiver_gtk.c:1235
 msgid "_None"
 msgstr "_Asnjë"
 
-#: src/compose.c:8917 src/prefs_template.c:785
+#: src/compose.c:8970 src/prefs_template.c:785
 #, c-format
 msgid "The body of the template has an error at line %d."
 msgstr "Lënda e gjedhes ka një gabim në rreshtin %d."
 
-#: src/compose.c:9014
+#: src/compose.c:9067
 #, c-format
 msgctxt "'%s' stands for a header name"
 msgid "Template '%s' format error."
 msgstr "Gabim formati gjedhesh “%s”."
 
-#: src/compose.c:9468
+#: src/compose.c:9521
 msgid "Invalid MIME type."
 msgstr "Lloji MIME i pavlefshëm."
 
-#: src/compose.c:9483
+#: src/compose.c:9536
 msgid "File doesn't exist or is empty."
 msgstr "Kartela s’ekziston, ose është e zbrazët."
 
-#: src/compose.c:9554
+#: src/compose.c:9607
 msgid "Properties"
 msgstr "Veti"
 
-#: src/compose.c:9572
+#: src/compose.c:9625
 msgid "MIME type"
 msgstr "Lloj MIME"
 
-#: src/compose.c:9605
+#: src/compose.c:9658
 msgid "Encoding"
 msgstr "Kodim"
 
-#: src/compose.c:9625
+#: src/compose.c:9678
 msgid "Path"
 msgstr "Shteg"
 
-#: src/compose.c:9626
+#: src/compose.c:9679
 msgid "File name"
 msgstr "Emër kartele"
 
-#: src/compose.c:9722
+#: src/compose.c:9775
 #, c-format
 msgid ""
 "Could not write the body to file:\n"
@@ -2585,13 +2614,13 @@ msgstr ""
 "S’u shkrua dot lënda te kartela:\n"
 "%s"
 
-#: src/compose.c:9756
+#: src/compose.c:9809
 msgid "Socket communication with an external editor is only available on X11."
 msgstr ""
 "Komunikimi me socket-i me një përpunues të jashtëm është i përdorshëm vetëm "
 "nën X11."
 
-#: src/compose.c:9791
+#: src/compose.c:9844
 #, c-format
 msgid ""
 "Could not spawn the following external editor command:\n"
@@ -2602,16 +2631,16 @@ msgstr ""
 "%s\n"
 "%s"
 
-#: src/compose.c:9835
+#: src/compose.c:9888
 #, c-format
 msgid "External editor stopped with an error: %s"
 msgstr "Përpunuesi i jashtëm u ndal me gabimin: %s"
 
-#: src/compose.c:9905
+#: src/compose.c:9958
 msgid "process id: %"
 msgstr "id procesi: %s"
 
-#: src/compose.c:9908
+#: src/compose.c:9961
 #, c-format
 msgid ""
 "The external editor is still working.\n"
@@ -2622,19 +2651,19 @@ msgstr ""
 "Të detyrohet përfundimi i procesit?\n"
 "%s"
 
-#: src/compose.c:10333 src/messageview.c:1089
+#: src/compose.c:10386 src/messageview.c:1089
 msgid "Claws Mail needs network access in order to send this email."
 msgstr "Që të mund të dërgojë këtë email, Claws Mail lyp hyrje në rrjet."
 
-#: src/compose.c:10536
+#: src/compose.c:10589
 msgid "Could not save draft."
 msgstr "S’u ruajt dot skica."
 
-#: src/compose.c:10540
+#: src/compose.c:10593
 msgid "Could not save draft"
 msgstr "S’u ruajt dot skica"
 
-#: src/compose.c:10541
+#: src/compose.c:10594
 msgid ""
 "Could not save draft.\n"
 "Do you want to cancel exit or discard this email?"
@@ -2642,24 +2671,24 @@ msgstr ""
 "S’u ruajt dot skica.\n"
 "Doni të anulohet dalja, apo të hidhet tej ky email?"
 
-#: src/compose.c:10543
+#: src/compose.c:10596
 msgid "_Cancel exit"
 msgstr "_Anulo daljen"
 
-#: src/compose.c:10543
+#: src/compose.c:10596
 msgid "_Discard email"
 msgstr "_Hidhe tej email-in"
 
-#: src/compose.c:10734 src/compose.c:10748
+#: src/compose.c:10787 src/compose.c:10801
 msgid "Select file"
 msgstr "Përzgjidhni kartelë"
 
-#: src/compose.c:10762
+#: src/compose.c:10815
 #, c-format
 msgid "File '%s' could not be read."
 msgstr "S’u lexua dot kartela “%s”."
 
-#: src/compose.c:10764
+#: src/compose.c:10817
 #, c-format
 msgid ""
 "File '%s' contained invalid characters\n"
@@ -2668,50 +2697,50 @@ msgstr ""
 "Kartela “%s”'përmban shenja të pavlefshme\n"
 "për kodin e tanishëm, futja mund të jetë e pasaktë."
 
-#: src/compose.c:10841
+#: src/compose.c:10894
 msgid "Discard message"
 msgstr "Hidhe tej mesazhin"
 
-#: src/compose.c:10842
+#: src/compose.c:10895
 msgid "This message has been modified. Discard it?"
 msgstr "Ky mesazh është ndryshuar. Të hidhet tej?"
 
-#: src/compose.c:10843 src/plugins/managesieve/sieve_editor.c:439
+#: src/compose.c:10896 src/plugins/managesieve/sieve_editor.c:439
 msgid "_Discard"
 msgstr "_Hidhe tej"
 
-#: src/compose.c:10843 src/compose.c:10848
+#: src/compose.c:10896 src/compose.c:10901
 msgid "_Save to Drafts"
 msgstr "_Ruaje te Skicat"
 
-#: src/compose.c:10846 src/plugins/managesieve/sieve_editor.c:437
+#: src/compose.c:10899 src/plugins/managesieve/sieve_editor.c:437
 msgid "Save changes"
 msgstr "Ruaji ndryshimet"
 
-#: src/compose.c:10847
+#: src/compose.c:10900
 msgid "This message has been modified. Save the latest changes?"
 msgstr "Ky mesazh është ndryshuar. Të ruhen ndryshimet e fundit?"
 
-#: src/compose.c:10848
+#: src/compose.c:10901
 msgid "_Don't save"
 msgstr "_Mos e ruaj"
 
-#: src/compose.c:10919
+#: src/compose.c:10972
 #, c-format
 msgid "Do you want to apply the template '%s'?"
 msgstr "Doni të aplikohet gjedhja “%s”?"
 
-#: src/compose.c:10921
+#: src/compose.c:10974
 msgid "Apply template"
 msgstr "Apliko gjedhe"
 
-#: src/compose.c:10922 src/prefs_actions.c:339 src/prefs_filtering_action.c:597
+#: src/compose.c:10975 src/prefs_actions.c:339 src/prefs_filtering_action.c:597
 #: src/prefs_filtering.c:566 src/prefs_matcher.c:830 src/prefs_template.c:317
 #: src/prefs_toolbar.c:1004
 msgid "_Replace"
 msgstr "_Zëvendësoje"
 
-#: src/compose.c:11135
+#: src/compose.c:11188
 #, c-format
 msgid ""
 "The pasted image has been attached as: \n"
@@ -2720,7 +2749,7 @@ msgstr ""
 "Figura e ngjitur është është bashkëngjitur si: \n"
 "%s"
 
-#: src/compose.c:11973
+#: src/compose.c:12026
 #, c-format
 msgid ""
 "Do you want to insert the contents of the file into the message body, or "
@@ -2735,24 +2764,24 @@ msgstr[1] ""
 "Doni të futet lënda e %d kartelave te lënda e mesazhit, apo të bashkëngjiten "
 "te email-i?"
 
-#: src/compose.c:11979
+#: src/compose.c:12032
 msgid "Insert or attach?"
 msgstr "Të futet, apo të bashkëngjitet?"
 
-#: src/compose.c:11980
+#: src/compose.c:12033
 msgid "_Attach"
 msgstr "_Bashkëngjite"
 
-#: src/compose.c:12144
+#: src/compose.c:12197
 msgid "Remove row"
 msgstr "Hiqe rreshtin"
 
-#: src/compose.c:12218
+#: src/compose.c:12271
 #, c-format
 msgid "Quote format error at line %d."
 msgstr "Gabim formati citimi te rreshti %d."
 
-#: src/compose.c:12514
+#: src/compose.c:12567
 #, c-format
 msgid ""
 "You are about to reply to %d messages. Opening the windows could take some "
@@ -3469,9 +3498,9 @@ msgstr "Fletëstil"
 #: src/exphtmldlg.c:448 src/gtk/colorlabel.c:369 src/gtk/colorlabel.c:495
 #: src/gtk/gtkaspell.c:1558 src/gtk/gtkaspell.c:2192 src/gtk/menu.c:143
 #: src/mainwindow.c:1177 src/plugins/archive/archiver_prefs.c:239
-#: src/plugins/libravatar/libravatar_prefs.c:322 src/prefs_account.c:1143
+#: src/plugins/libravatar/libravatar_prefs.c:328 src/prefs_account.c:1143
 #: src/prefs_spelling.c:329 src/prefs_toolbar.c:770 src/prefs_toolbar.c:1421
-#: src/summaryview.c:6275
+#: src/summaryview.c:6335
 msgid "None"
 msgstr "Asnjë"
 
@@ -3723,7 +3752,7 @@ msgstr "Eksporto Libër Adresash te Kartelë LDIF"
 msgid "Distinguished Name"
 msgstr "Distinguished Name"
 
-#: src/export.c:112 src/summaryview.c:8499
+#: src/export.c:112 src/summaryview.c:8563
 msgid "Export to mbox file"
 msgstr "Eksportoje në kartelë mbox"
 
@@ -3933,7 +3962,7 @@ msgstr "rregull përpunimi “%s” [ %s ]\n"
 #: src/filtering.c:857
 #, c-format
 msgid "processing rule <unnamed> [ %s ]\n"
-msgstr "rregull përpunimi <unnamed> [ %s ]\n"
+msgstr "rregull përpunimi <pa paemër> [ %s ]\n"
 
 #: src/filtering.c:875
 #, c-format
@@ -3943,7 +3972,7 @@ msgstr "rregull i çaktivizuar “%s” [ %s ]\n"
 #: src/filtering.c:879
 #, c-format
 msgid "disabled rule <unnamed> [ %s ]\n"
-msgstr "rregull i çaktivizuar <unnamed> [ %s ]\n"
+msgstr "rregull i çaktivizuar <pa emër> [ %s ]\n"
 
 #: src/filtering.c:917
 msgid "undetermined"
@@ -4139,13 +4168,13 @@ msgstr "Caktoni shtylla të Shfaqura"
 
 #: src/folderview.c:406 src/folderview.c:453
 #: src/plugins/notification/notification_lcdproc.c:141
-#: src/prefs_folder_column.c:78 src/prefs_matcher.c:428 src/summaryview.c:6543
+#: src/prefs_folder_column.c:78 src/prefs_matcher.c:428 src/summaryview.c:6603
 msgid "New"
 msgstr "Të rinj"
 
 #: src/folderview.c:407 src/folderview.c:454
 #: src/plugins/notification/notification_lcdproc.c:145
-#: src/prefs_folder_column.c:79 src/prefs_matcher.c:427 src/summaryview.c:6545
+#: src/prefs_folder_column.c:79 src/prefs_matcher.c:427 src/summaryview.c:6605
 #: src/toolbar.c:521
 msgid "Unread"
 msgstr "Të palexuar"
@@ -4156,7 +4185,7 @@ msgid "Total"
 msgstr "Gjithsej"
 
 #. TRANSLATORS: This in Number sign in American style
-#: src/folderview.c:456 src/summaryview.c:470
+#: src/folderview.c:456 src/summaryview.c:475
 msgid "#"
 msgstr "#"
 
@@ -4164,7 +4193,7 @@ msgstr "#"
 msgid "Setting folder info..."
 msgstr "Po ujdisen hollësi dosjeje…"
 
-#: src/folderview.c:867 src/summaryview.c:4280
+#: src/folderview.c:867 src/summaryview.c:4340
 msgid "Mark all as read"
 msgstr "Vëru shenjë të tërëve si të lexuar"
 
@@ -4176,12 +4205,12 @@ msgstr ""
 "Doni vërtet t’u vihet shenjë si të lexuar krejt email-eve në këtë dosje dhe "
 "nëndosjet e saj?"
 
-#: src/folderview.c:870 src/summaryview.c:4281
+#: src/folderview.c:870 src/summaryview.c:4341
 msgid "Do you really want to mark all mails in this folder as read?"
 msgstr ""
 "Doni vërtet t’u vihet shenjë si të lexuar krejt email-eve në këtë dosje?"
 
-#: src/folderview.c:873 src/summaryview.c:4326
+#: src/folderview.c:873 src/summaryview.c:4386
 msgid "Mark all as unread"
 msgstr "Vëru shenjë të tërëve si të palexuar"
 
@@ -4193,7 +4222,7 @@ msgstr ""
 "Doni vërtet t’u vihet shenjë si të palexuar krejt email-eve në këtë dosje "
 "dhe nëndosjet e saj?"
 
-#: src/folderview.c:876 src/summaryview.c:4327
+#: src/folderview.c:876 src/summaryview.c:4387
 msgid "Do you really want to mark all mails in this folder as unread?"
 msgstr ""
 "Doni vërtet t’u vihet shenjë si të palexuar krejt email-eve në këtë dosje?"
@@ -4347,7 +4376,7 @@ msgstr "Lëvizja dështoi!"
 msgid "Processing configuration for folder %s"
 msgstr "Po përpunohet formësimi për dosjen %s"
 
-#: src/folderview.c:3200 src/summaryview.c:4735 src/summaryview.c:4841
+#: src/folderview.c:3200 src/summaryview.c:4795 src/summaryview.c:4901
 msgid "The destination folder can only be used to store subfolders."
 msgstr "Dosja vendmbërritje mund të përdoret vetëm për të depozituar nëndosje."
 
@@ -4401,7 +4430,7 @@ msgstr "i panjohur"
 msgid "Can't retrieve newsgroup list."
 msgstr "S’merret dot listë grupi lajmesh."
 
-#: src/grouplistdialog.c:476 src/gtk/gtkutils.c:2269 src/summaryview.c:1673
+#: src/grouplistdialog.c:476 src/gtk/gtkutils.c:2269 src/summaryview.c:1733
 msgid "Done."
 msgstr "U bë."
 
@@ -4684,7 +4713,7 @@ msgstr "E kuqe"
 
 #: src/gtk/colorlabel.c:40 src/prefs_common.c:377
 msgid "Pink"
-msgstr "Rozë"
+msgstr "E trëndafiltë"
 
 #: src/gtk/colorlabel.c:41 src/prefs_common.c:381
 msgid "Sky blue"
@@ -4716,7 +4745,7 @@ msgstr "E kuqe e errët"
 
 #: src/gtk/colorlabel.c:48 src/prefs_common.c:409
 msgid "Dark pink"
-msgstr "Ngjyrë trëndafili e errët"
+msgstr "E trëbdafiltë e errët"
 
 #: src/gtk/colorlabel.c:49 src/prefs_common.c:413
 msgid "Steel blue"
@@ -4767,7 +4796,7 @@ msgstr "S’u gatit dot kontrollori i drejtshkrimit për %s."
 
 #: src/gtk/gtkaspell.c:700
 msgid "Couldn't initialize Enchant broker."
-msgstr ""
+msgstr "S’u gatit dot ndërmjetësues për Enchant."
 
 #: src/gtk/gtkaspell.c:706
 #, c-format
@@ -4880,7 +4909,7 @@ msgstr "Po formësohet…"
 
 #: src/gtk/headers.h:9 src/prefs_filtering_action.c:1237
 #: src/prefs_matcher.c:675 src/prefs_matcher.c:2363 src/prefs_summaries.c:701
-#: src/prefs_summary_column.c:83 src/quote_fmt.c:48 src/summaryview.c:468
+#: src/prefs_summary_column.c:83 src/quote_fmt.c:48 src/summaryview.c:473
 msgid "Date"
 msgstr "Datë"
 
@@ -4891,7 +4920,7 @@ msgstr "Datë:"
 #: src/gtk/headers.h:10 src/gtk/quicksearch.c:828
 #: src/prefs_filtering_action.c:1234 src/prefs_matcher.c:2360
 #: src/prefs_summaries.c:703 src/prefs_summary_column.c:81 src/quote_fmt.c:49
-#: src/summaryview.c:466
+#: src/summaryview.c:471
 msgid "From"
 msgstr "Nga"
 
@@ -4914,7 +4943,7 @@ msgstr "Përgjigjuni-Te"
 #: src/gtk/headers.h:13 src/gtk/quicksearch.c:834
 #: src/prefs_filtering_action.c:1235 src/prefs_matcher.c:2361
 #: src/prefs_summaries.c:704 src/prefs_summary_column.c:82 src/quote_fmt.c:56
-#: src/summaryview.c:467
+#: src/summaryview.c:472
 msgid "To"
 msgstr "Për"
 
@@ -4952,7 +4981,7 @@ msgstr "Referenca:"
 #: src/gtk/headers.h:19 src/gtk/quicksearch.c:822
 #: src/prefs_filtering_action.c:1233 src/prefs_matcher.c:2359
 #: src/prefs_summaries.c:705 src/prefs_summary_column.c:80 src/quote_fmt.c:55
-#: src/summaryview.c:465
+#: src/summaryview.c:470
 msgid "Subject"
 msgstr "Subjekt"
 
@@ -5077,7 +5106,7 @@ msgstr "Parë:"
 #: src/gtk/headers.h:37 src/gtk/progressdialog.c:143
 #: src/gtk/sslcertwindow.c:188 src/prefs_summaries.c:709
 #: src/prefs_summary_column.c:78 src/prefs_themes.c:1109 src/ssl_manager.c:124
-#: src/summaryview.c:2894
+#: src/summaryview.c:2954
 msgid "Status"
 msgstr "Gjendje"
 
@@ -5471,7 +5500,7 @@ msgstr ""
 #: src/plugins/dillo/dillo_prefs.c:128 src/plugins/fancy/fancy_prefs.c:112
 #: src/plugins/fetchinfo/fetchinfo_plugin_gtk.c:181
 #: src/plugins/keyword_warner/keyword_warner_prefs.c:234
-#: src/plugins/libravatar/libravatar_prefs.c:570
+#: src/plugins/libravatar/libravatar_prefs.c:590
 #: src/plugins/litehtml_viewer/lh_prefs.c:73
 #: src/plugins/managesieve/sieve_prefs.c:423
 #: src/plugins/notification/notification_prefs.c:429
@@ -5487,7 +5516,7 @@ msgstr ""
 #: src/plugins/rssyl/rssyl_prefs.c:87
 #: src/plugins/spam_report/spam_report_prefs.c:82
 #: src/plugins/spamassassin/spamassassin_gtk.c:665
-#: src/plugins/vcalendar/vcal_prefs.c:775 src/prefs_toolbar.c:924
+#: src/plugins/vcalendar/vcal_prefs.c:829 src/prefs_toolbar.c:924
 msgid "Plugins"
 msgstr "Shtojca"
 
@@ -5795,7 +5824,7 @@ msgid "Run on select"
 msgstr ""
 
 #: src/gtk/quicksearch.c:903 src/gtk/quicksearch.c:966
-#: src/gtk/quicksearch.c:988 src/plugins/libravatar/libravatar_prefs.c:259
+#: src/gtk/quicksearch.c:988 src/plugins/libravatar/libravatar_prefs.c:265
 #: src/prefs_actions.c:355 src/prefs_filtering.c:582 src/prefs_template.c:334
 #: src/summary_search.c:317
 msgid "C_lear"
@@ -5985,15 +6014,15 @@ msgstr "Etiketa:"
 
 #: src/headerview.c:193 src/plugins/notification/notification_popup.c:313
 #: src/plugins/notification/notification_popup.c:620
-#: src/plugins/notification/notification_trayicon.c:885 src/summaryview.c:3496
-#: src/summaryview.c:3514 src/summaryview.c:3553
+#: src/plugins/notification/notification_trayicon.c:885 src/summaryview.c:3556
+#: src/summaryview.c:3574 src/summaryview.c:3613
 msgid "(No From)"
 msgstr "(Pa Nga)"
 
 #: src/headerview.c:211 src/plugins/notification/notification_popup.c:315
 #: src/plugins/notification/notification_popup.c:624
-#: src/plugins/notification/notification_trayicon.c:888 src/summaryview.c:3565
-#: src/summaryview.c:3568
+#: src/plugins/notification/notification_trayicon.c:888 src/summaryview.c:3625
+#: src/summaryview.c:3628
 msgid "(No Subject)"
 msgstr "(Pa Subjekt)"
 
@@ -6065,7 +6094,7 @@ msgstr "gabim fatal"
 
 #: src/imap.c:654
 msgid "protocol error (very probably non-RFC compliance from the server)"
-msgstr ""
+msgstr "gabim protokolli (ka shumë mundësi pajtueshmëri jo-RFC nga shërbyesi)"
 
 #: src/imap.c:658
 msgid "connection not accepted"
@@ -6344,11 +6373,11 @@ msgstr "Lidhja IMAP me %s u shkëput. Po rilidhet…\n"
 msgid "Claws Mail needs network access in order to access the IMAP server."
 msgstr "Që të mund të përdorë shërbyes IMAP, Claws Mail lyp hyrje në rrjet."
 
-#: src/imap.c:1244 src/inc.c:884 src/news.c:399 src/send_message.c:293
+#: src/imap.c:1244 src/inc.c:884 src/news.c:399 src/send_message.c:294
 msgid "Insecure connection"
 msgstr "Lidhje jo e siguruar"
 
-#: src/imap.c:1245 src/inc.c:885 src/news.c:400 src/send_message.c:294
+#: src/imap.c:1245 src/inc.c:885 src/news.c:400 src/send_message.c:295
 msgid ""
 "This connection is configured to be secured using TLS, but TLS is not "
 "available in this build of Claws Mail. \n"
@@ -6362,7 +6391,7 @@ msgstr ""
 "Doni të vazhdohet me lidhjen te ky shërbyes? Komunikimi s’do të jetë i "
 "siguruar."
 
-#: src/imap.c:1251 src/inc.c:891 src/news.c:406 src/send_message.c:300
+#: src/imap.c:1251 src/inc.c:891 src/news.c:406 src/send_message.c:301
 msgid "Con_tinue connecting"
 msgstr "_Vazhdo të bësh lidhjen"
 
@@ -6779,13 +6808,13 @@ msgstr "Përzgjidhni kartelë LDIF për importim."
 msgid "R"
 msgstr "R"
 
-#: src/importldif.c:707 src/summaryview.c:463
+#: src/importldif.c:707 src/summaryview.c:468
 msgid "S"
 msgstr "S"
 
 #: src/importldif.c:713
 msgid "LDIF Field Name"
-msgstr "Emër Fushe LDFI"
+msgstr "Emër Fushe LDIF"
 
 #: src/importldif.c:718
 msgid "Attribute Name"
@@ -6922,7 +6951,7 @@ msgid "Auth failed"
 msgstr "Mirëfilltësimi dështoi"
 
 #: src/inc.c:726 src/prefs_matcher.c:433 src/prefs_summaries.c:712
-#: src/prefs_summary_column.c:87 src/summaryview.c:2890 src/summaryview.c:6569
+#: src/prefs_summary_column.c:87 src/summaryview.c:2950 src/summaryview.c:6629
 msgid "Locked"
 msgstr "Të kyçur"
 
@@ -6962,7 +6991,7 @@ msgid "Can't connect to POP3 server: %s:%d\n"
 msgstr "S’bëhet dot lidhja te shërbyes POP3: %s:%d\n"
 
 #: src/inc.c:1015 src/plugins/managesieve/managesieve.c:426
-#: src/send_message.c:522
+#: src/send_message.c:523
 msgid "Authenticating..."
 msgstr "Po bëhet mirëfilltësimi…"
 
@@ -6987,7 +7016,7 @@ msgstr "Po merret numri i mesazheve të rinj (UIDL)…"
 msgid "Getting the size of messages (LIST)..."
 msgstr "Po merret madhësia e mesazheve (LIST)…"
 
-#: src/inc.c:1042 src/send_message.c:540
+#: src/inc.c:1042 src/send_message.c:541
 msgid "Quitting"
 msgstr "Po dilet"
 
@@ -7038,7 +7067,7 @@ msgstr "Gabim socket-i."
 msgid "Socket error on connection to %s:%d."
 msgstr "Gabim socket-i në lidhje me %s:%d."
 
-#: src/inc.c:1270 src/send_message.c:451 src/send_message.c:714
+#: src/inc.c:1270 src/send_message.c:452 src/send_message.c:715
 msgid "Connection closed by the remote host."
 msgstr "Lidhja u mbyll nga strehë e largët."
 
@@ -7060,11 +7089,11 @@ msgstr ""
 "Kutia postare është e kyçur.:\n"
 "%s"
 
-#: src/inc.c:1288 src/send_message.c:699
+#: src/inc.c:1288 src/send_message.c:700
 msgid "Authentication failed."
 msgstr "Mirëfilltësimi dështoi."
 
-#: src/inc.c:1294 src/send_message.c:702
+#: src/inc.c:1294 src/send_message.c:703
 #, c-format
 msgid ""
 "Authentication failed:\n"
@@ -7073,7 +7102,7 @@ msgstr ""
 "Mirëfilltësimi dështoi:\n"
 "%s"
 
-#: src/inc.c:1299 src/send_message.c:718
+#: src/inc.c:1299 src/send_message.c:719
 msgid ""
 "Session timed out. You may be able to recover by increasing the timeout "
 "value in Preferences/Other/Miscellaneous."
@@ -7401,13 +7430,14 @@ msgid ""
 "                         request: search string\n"
 "                         recursive: false if arg. starts with 0, n, N, f or F"
 msgstr ""
-"  --search dosje lloj kërkesë [recursive]\n"
-"                         kërkohet te mesazhet\n"
-"                         dosje p.sh.: \"#mh/Mailbox/inbox\" ose \"Mail\"\n"
+"  --search dosje lloj kërkesë [rekursiv]\n"
+"                         kërkohet te dosje\n"
+"                         mesazhesh, p.sh.: \"#mh/Mailbox/inbox\", ose "
+"\"Mail\"\n"
 "                         lloj: s[ubject],f[rom],t[o],e[xtended],m[ixed] ose "
 "g: tag\n"
 "                         kërkesë: varg kërkimi\n"
-"                         recursive: e rreme, nëse arg. fillon me 0, n, N, f "
+"                         rekursiv: e rreme, nëse arg. fillon me 0, n, N, f "
 "ose F"
 
 #: src/main.c:2025
@@ -7462,6 +7492,8 @@ msgid ""
 "  --connection-status    show whether the connection mode is online or "
 "offline"
 msgstr ""
+"  --connection-status    shfaq nëse mënyra për lidhjen është “në linjë” apo "
+"“jo në linjë”"
 
 #: src/main.c:2037
 msgid "  --exit --quit -q       exit Claws Mail"
@@ -7558,7 +7590,7 @@ msgstr "NetworkManager: rrjeti s’është në linjë.\n"
 msgid "_File"
 msgstr "_Kartelë"
 
-#: src/mainwindow.c:519 src/messageview.c:213 src/summaryview.c:444
+#: src/mainwindow.c:519 src/messageview.c:213 src/summaryview.c:449
 msgid "_View"
 msgstr "_Parje"
 
@@ -7660,7 +7692,7 @@ msgstr "_Renditi"
 
 #: src/mainwindow.c:575
 msgid "_Attract by subject"
-msgstr ""
+msgstr "_Bëji tok sipas subjektesh"
 
 #: src/mainwindow.c:577
 msgid "E_xpand all threads"
@@ -7831,28 +7863,28 @@ msgid "Write a news message"
 msgstr "Shkruani një mesazh të ri"
 
 #: src/mainwindow.c:667 src/messageview.c:303
-#: src/plugins/notification/notification_banner.c:96 src/summaryview.c:428
+#: src/plugins/notification/notification_banner.c:96 src/summaryview.c:433
 msgid "_Reply"
 msgstr "_Përgjigjuni"
 
-#: src/mainwindow.c:668 src/messageview.c:304 src/summaryview.c:429
+#: src/mainwindow.c:668 src/messageview.c:304 src/summaryview.c:434
 msgid "Repl_y to"
 msgstr "Përgjigjuni _te"
 
-#: src/mainwindow.c:671 src/messageview.c:307 src/summaryview.c:432
+#: src/mainwindow.c:671 src/messageview.c:307 src/summaryview.c:437
 msgid "Mailing _list"
 msgstr "_Listë postimesh"
 
 #: src/mainwindow.c:672
 msgid "Follow-up and reply to"
-msgstr "“Follow-up” dhe përgjigje për"
+msgstr "Vazhdim dhe përgjigje për"
 
-#: src/mainwindow.c:675 src/messageview.c:310 src/summaryview.c:434
+#: src/mainwindow.c:675 src/messageview.c:310 src/summaryview.c:439
 #: src/toolbar.c:2490
 msgid "_Forward"
 msgstr "_Përcille"
 
-#: src/mainwindow.c:676 src/messageview.c:311 src/summaryview.c:435
+#: src/mainwindow.c:676 src/messageview.c:311 src/summaryview.c:440
 #: src/toolbar.c:2491
 msgid "For_ward as attachment"
 msgstr "Për_cille si bashkëngjitje"
@@ -7913,7 +7945,7 @@ msgstr "Fshije _rrjedhën"
 msgid "Cancel a news message"
 msgstr "Anuloni një mesazh lajmesh"
 
-#: src/mainwindow.c:702 src/summaryview.c:437
+#: src/mainwindow.c:702 src/summaryview.c:442
 msgid "_Marks"
 msgstr "_Shenja"
 
@@ -7975,11 +8007,11 @@ msgstr "Kyçe"
 msgid "Unlock"
 msgstr "Shkyçe"
 
-#: src/mainwindow.c:726 src/summaryview.c:438
+#: src/mainwindow.c:726 src/summaryview.c:443
 msgid "Color la_bel"
 msgstr "_Etiketë ngjyre"
 
-#: src/mainwindow.c:727 src/summaryview.c:439
+#: src/mainwindow.c:727 src/summaryview.c:444
 msgid "Ta_gs"
 msgstr "_Etiketa"
 
@@ -8048,7 +8080,7 @@ msgstr "Sipas _Subjektesh"
 msgid "By S_ender"
 msgstr "Sipas _Dërguesi"
 
-#: src/mainwindow.c:756 src/messageview.c:327 src/summaryview.c:442
+#: src/mainwindow.c:756 src/messageview.c:327 src/summaryview.c:447
 msgid "Create processing rule"
 msgstr "Krijoni rregull përpunimi"
 
@@ -8324,7 +8356,7 @@ msgstr "Zbritës"
 msgid "_Auto detect"
 msgstr "_Vetëpikase"
 
-#: src/mainwindow.c:1298 src/summaryview.c:6497
+#: src/mainwindow.c:1298 src/summaryview.c:6557
 msgid "Modify tags..."
 msgstr "Ndryshoni etiketa…"
 
@@ -8372,14 +8404,12 @@ msgid "none"
 msgstr "asnjë"
 
 #: src/mainwindow.c:2726
-#, fuzzy
 msgid "Hide Message view"
-msgstr "Pamje mesazhesh"
+msgstr "Fshihe pamjen Mesazhe"
 
 #: src/mainwindow.c:2733
-#, fuzzy
 msgid "Show Message view"
-msgstr "Pamje mesazhesh"
+msgstr "Shfaqe pamjen Mesazhe"
 
 #: src/mainwindow.c:2900 src/mainwindow.c:2905
 msgid "Delete all messages in trash folders?"
@@ -8509,7 +8539,7 @@ msgstr "S’u gjetën mesazhe të përsëdytur në %d dosje.\n"
 msgid "Select folder to go to"
 msgstr "Përzgjidhni dosje ku të kalohet"
 
-#: src/mainwindow.c:5067 src/summaryview.c:5940
+#: src/mainwindow.c:5067 src/summaryview.c:6000
 msgid "Processing rules to apply before folder rules"
 msgstr "Rregulla përpunimi për t’u aplikuar para rregullash dosjeje"
 
@@ -8517,7 +8547,7 @@ msgstr "Rregulla përpunimi për t’u aplikuar para rregullash dosjeje"
 msgid "Processing rules to apply after folder rules"
 msgstr "Rregulla përpunimi për t’u aplikuar pas rregullash dosjeje"
 
-#: src/mainwindow.c:5083 src/summaryview.c:5951
+#: src/mainwindow.c:5083 src/summaryview.c:6011
 msgid "Filtering configuration"
 msgstr "Formësim filtrimi"
 
@@ -8832,28 +8862,28 @@ msgstr ""
 "të dëftesës:"
 
 #: src/messageview.c:2218 src/mimeview.c:2108
-#: src/plugins/fancy/fancy_viewer.c:829 src/summaryview.c:5025
+#: src/plugins/fancy/fancy_viewer.c:829 src/summaryview.c:5085
 msgid "Save as"
 msgstr "Ruaje si"
 
-#: src/messageview.c:2227 src/summaryview.c:5034
+#: src/messageview.c:2227 src/summaryview.c:5094
 msgid "Append or Overwrite"
 msgstr "Shtojeni, ose Mbishkruajeni"
 
-#: src/messageview.c:2228 src/summaryview.c:5035
+#: src/messageview.c:2228 src/summaryview.c:5095
 msgid "Append or overwrite existing file?"
 msgstr "Të shtohet te kartela ekzistuese, apo të mbishkruhet?"
 
-#: src/messageview.c:2229 src/summaryview.c:5036
+#: src/messageview.c:2229 src/summaryview.c:5096
 msgid "_Append"
 msgstr "_Shtoje"
 
-#: src/messageview.c:2229 src/summaryview.c:5036
+#: src/messageview.c:2229 src/summaryview.c:5096
 msgid "_Overwrite"
 msgstr "_Mbishkruaje"
 
-#: src/messageview.c:2240 src/messageview.c:2243 src/summaryview.c:5047
-#: src/summaryview.c:5050 src/summaryview.c:5065
+#: src/messageview.c:2240 src/messageview.c:2243 src/summaryview.c:5107
+#: src/summaryview.c:5110 src/summaryview.c:5125
 #, c-format
 msgid "Couldn't save the file '%s'."
 msgstr "S’u ruajt dot kartela “%s”."
@@ -8886,8 +8916,8 @@ msgstr ""
 "\n"
 "  Mesazhi është fshirë, ose shpënë në tjetër dosje"
 
-#: src/messageview.c:3081 src/messageview.c:3087 src/summaryview.c:4412
-#: src/summaryview.c:7304
+#: src/messageview.c:3081 src/messageview.c:3087 src/summaryview.c:4472
+#: src/summaryview.c:7368
 msgid "An error happened while learning.\n"
 msgstr "Ndodhi një gabim teksa mësohej.\n"
 
@@ -8927,7 +8957,7 @@ msgstr ""
 msgid "Remove mailbox"
 msgstr "Hiqe kutinë postare"
 
-#: src/mimeview.c:232 src/prefs_actions.c:1458
+#: src/mimeview.c:232 src/prefs_actions.c:1459
 msgid "_Open"
 msgstr "_Hap"
 
@@ -8965,7 +8995,7 @@ msgstr "Lloj MIME"
 
 #: src/mimeview.c:410 src/mimeview.c:2834
 msgid "Show MIME view"
-msgstr ""
+msgstr "Shfaq pamje MIME"
 
 #: src/mimeview.c:1073 src/mimeview.c:1078 src/mimeview.c:1087
 #: src/mimeview.c:1093
@@ -9147,11 +9177,11 @@ msgid "Type:"
 msgstr "Lloj:"
 
 #: src/mimeview.c:2659 src/plugins/pdf_viewer/poppler_viewer.c:706
-#: src/summaryview.c:2784
+#: src/summaryview.c:2844
 msgid "Size:"
 msgstr "Madhësi:"
 
-#: src/mimeview.c:2673 src/plugins/vcalendar/vcalendar.c:1255
+#: src/mimeview.c:2673 src/plugins/vcalendar/vcalendar.c:1302
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1620
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1631
 msgid "Description:"
@@ -9159,7 +9189,7 @@ msgstr "Përshkrim:"
 
 #: src/mimeview.c:2820
 msgid "Hide MIME view"
-msgstr ""
+msgstr "Fshihe pamjen MIME"
 
 #: src/news.c:298
 #, c-format
@@ -9266,63 +9296,68 @@ msgstr "Shpajtomë nga grupi i lajmeve"
 msgid "Rename newsgroup folder"
 msgstr "Riemërtoni dosje grupi lajmesh"
 
-#: src/oauth2.c:424
+#: src/oauth2.c:345
+#, fuzzy
+msgid "OAuth2 token too long\n"
+msgstr "S’u mor token hyrjeje OAuth2\n"
+
+#: src/oauth2.c:426
 msgid "OAuth2 socket write error\n"
 msgstr "Gabim shkrimi socket-i OAuth2\n"
 
-#: src/oauth2.c:450
+#: src/oauth2.c:452
 msgid "OAuth2 socket timeout error\n"
 msgstr "Gabim mbarimi kohe socket-i OAuth2\n"
 
-#: src/oauth2.c:487
+#: src/oauth2.c:489
 msgid "OAuth2 missing authorization code\n"
 msgstr "Mungon kod autorizimi OAuth2\n"
 
-#: src/oauth2.c:493 src/oauth2.c:641
+#: src/oauth2.c:495 src/oauth2.c:643
 msgid "OAuth2 connection error\n"
 msgstr "Gabim lidhjeje për OAuth2\n"
 
-#: src/oauth2.c:505 src/oauth2.c:652
+#: src/oauth2.c:507 src/oauth2.c:654
 msgid "OAuth2 TLS connection error\n"
 msgstr "Gabim lidhjeje TLS OAuth2\n"
 
-#: src/oauth2.c:583 src/oauth2.c:727
+#: src/oauth2.c:585 src/oauth2.c:729
 msgid "OAuth2 access token obtained\n"
 msgstr "U mor token hyrjeje OAuth2\n"
 
-#: src/oauth2.c:585 src/oauth2.c:729 src/oauth2.c:871
+#: src/oauth2.c:587 src/oauth2.c:731 src/oauth2.c:873
 msgid "OAuth2 access token not obtained\n"
 msgstr "S’u mor token hyrjeje OAuth2\n"
 
-#: src/oauth2.c:592
+#: src/oauth2.c:594
 msgid "OAuth2 refresh token obtained\n"
 msgstr "U mor token rifreskimi OAuth2\n"
 
-#: src/oauth2.c:594
+#: src/oauth2.c:596
 msgid "OAuth2 refresh token not obtained\n"
 msgstr "S’u mor token rifreskimi OAuth2\n"
 
-#: src/oauth2.c:736
+#: src/oauth2.c:738
 msgid "OAuth2 replacement refresh token provided\n"
 msgstr "U dha zëvendësim token-i rifreskimi OAuth2\n"
 
-#: src/oauth2.c:738
+#: src/oauth2.c:740
 msgid "OAuth2 replacement refresh token not provided\n"
 msgstr "S’u dha zëvendësim token-i rifreskimi OAuth2\n"
 
-#: src/oauth2.c:852
+#: src/oauth2.c:854
 msgid "OAuth2 access token still fresh\n"
 msgstr "Token hyrjesh OAuth2 ende i freskët\n"
 
-#: src/oauth2.c:859
+#: src/oauth2.c:861
 msgid "OAuth2 obtaining access token using refresh token\n"
-msgstr ""
+msgstr "OAuth2 po merr token hyrjeje duke përdorur rifreskim token-i\n"
 
-#: src/oauth2.c:863
+#: src/oauth2.c:865
 msgid "OAuth2 trying for fresh access token with authorization code\n"
-msgstr ""
+msgstr "OAuth2 po provon për token të freskët hyrjeje me kod autorizimi\n"
 
-#: src/oauth2.c:883
+#: src/oauth2.c:885
 msgid "OAuth2 access and refresh token updated\n"
 msgstr "U përditësua token hyrjeje dhe rifreskimi OAuth2\n"
 
@@ -9368,25 +9403,23 @@ msgstr "Ripohoni frazëkalimin"
 
 #: src/plugins/acpi_notifier/acpi_notifier.c:53
 msgid "Acpi Notifier"
-msgstr "Acpi Notifier"
+msgstr "Njoftues Acpi"
 
 #: src/plugins/acpi_notifier/acpi_notifier.c:69
-#, fuzzy
 msgid ""
 "Make sure that the kernel module 'acerhk' is loaded.\n"
 "You can get it from https://sourceforge.net/projects/acerhk/"
 msgstr ""
 "Sigurohuni se moduli 'acerhk' i kernelit është ngarkuar.\n"
-"Mund ta merrni te http://www.cakey.de/acerhk/"
+"Mund ta merrni te https://sourceforge.net/projects/acerhk/"
 
 #: src/plugins/acpi_notifier/acpi_notifier.c:71
-#, fuzzy
 msgid ""
 "Make sure that the kernel module 'acer_acpi' is loaded.\n"
 "You can get it from https://code.google.com/archive/p/aceracpi/"
 msgstr ""
 "Sigurohuni se moduli 'acer_acpi' i kernelit është ngarkuar.\n"
-"Mund ta merrni te http://code.google.com/p/aceracpi/"
+"Mund ta merrni te https://code.google.com/archive/p/aceracpi/"
 
 #: src/plugins/acpi_notifier/acpi_notifier.c:73
 msgid "Make sure that the kernel module 'asus_laptop' is loaded."
@@ -9401,13 +9434,12 @@ msgid "Make sure that the kernel module 'ibm_acpi' is loaded."
 msgstr "Sigurohuni se moduli 'ibm_acpi' është ngarkuar."
 
 #: src/plugins/acpi_notifier/acpi_notifier.c:76
-#, fuzzy
 msgid ""
 "Make sure that you have 'apanelc' installed.\n"
 "You can get it from https://apanel.sourceforge.net/"
 msgstr ""
 "Sigurohuni se keni 'apanelc' të instaluar.\n"
-"Mund ta merrni prej http://apanel.sourceforge.net/"
+"Mund ta merrni prej httpa://apanel.sourceforge.net/"
 
 #: src/plugins/acpi_notifier/acpi_notifier.c:209
 #: src/plugins/acpi_notifier/acpi_notifier.c:215
@@ -9940,9 +9972,8 @@ msgid "Default compression"
 msgstr "Ngjeshje parazgjedhje"
 
 #: src/plugins/archive/archiver_prefs.c:243
-#, fuzzy
 msgid "Choose the default compression method"
-msgstr "Metodë ngjeshjeje"
+msgstr "Zgjidhni metodën parazgjedhje të  ngjeshjeve"
 
 #: src/plugins/archive/archiver_prefs.c:247
 msgid "Default format"
@@ -9950,7 +9981,7 @@ msgstr "Format parazgjedhje"
 
 #: src/plugins/archive/archiver_prefs.c:268
 msgid "Choose the default archive format"
-msgstr ""
+msgstr "Zgjidhni formatin parazgjedhje për arkiva"
 
 #: src/plugins/archive/archiver_prefs.c:272
 msgid "Default miscellaneous options"
@@ -10000,7 +10031,7 @@ msgid "Remove"
 msgstr "Hiqe"
 
 #: src/plugins/att_remover/att_remover.c:367 src/prefs_summaries.c:710
-#: src/prefs_summary_column.c:79 src/summaryview.c:2878
+#: src/prefs_summary_column.c:79 src/summaryview.c:2938
 msgid "Attachment"
 msgstr "Bashkëngjitje"
 
@@ -10053,7 +10084,7 @@ msgid ""
 msgstr ""
 "Kjo shtojcë heq bashkëngjitje nga email-e.\n"
 "\n"
-"Kujdes: ky veprim do të jetë tërësisht i pa-anulueshëm dhe bashkëngjitjet e "
+"Kujdes: ky veprim do të jetë tërësisht i pakthyeshëm dhe bashkëngjitjet e "
 "fshira do të humbin përgjithmonë, përgjithmonë, përgjithmonë."
 
 #: src/plugins/att_remover/att_remover.c:614
@@ -10411,7 +10442,7 @@ msgstr "Shteg për te i ekzekutueshëm bogofilter"
 #: src/plugins/bsfilter/bsfilter_gtk.c:231
 #: src/plugins/spamassassin/spamassassin_gtk.c:440
 msgid "Mark spam as read"
-msgstr "Të padëshiruarit vëri shenjë si të lexuar"
+msgstr "Të padëshiruarve vëru shenjë si të lexuar"
 
 #: src/plugins/bsfilter/bsfilter.c:79 src/plugins/bsfilter/bsfilter_gtk.c:400
 msgid "Bsfilter"
@@ -10525,9 +10556,9 @@ msgstr ""
 "A po punon clamd?"
 
 #: src/plugins/clamd/clamav_plugin.c:120
-#, fuzzy, c-format
+#, c-format
 msgid "Detected %s virus."
-msgstr "U pikas virus "
+msgstr "U pikas virus %s."
 
 #: src/plugins/clamd/clamav_plugin.c:136
 #, c-format
@@ -10792,62 +10823,55 @@ msgstr ""
 "S’është në fakt e dobishme."
 
 #: src/plugins/dillo/dillo_prefs.c:129
-#, fuzzy
 msgid "Dillo Browser"
-msgstr "Hape në Shfletues"
+msgstr "Shfletuesi Dillo"
 
 #: src/plugins/dillo/dillo_prefs.c:170
 msgid "Load remote links in mails"
-msgstr ""
+msgstr "Ngarko lidhje të largëta në email-e"
 
 #: src/plugins/dillo/dillo_prefs.c:176
 msgid "Equivalent to Dillo's '--local' option"
-msgstr ""
+msgstr "E barasvlershme me mundësinë '--local' të Dillo-s"
 
 #: src/plugins/dillo/dillo_prefs.c:178
 msgid "You can still load remote links by reloading the page"
-msgstr ""
+msgstr "Mundeni prapë të ngarkoni lidhje të jashtme duke ringarkuar faqen"
 
 #: src/plugins/dillo/dillo_prefs.c:194 src/plugins/fancy/fancy_prefs.c:285
-#, fuzzy
 msgid "Only for senders found in address book/folder"
-msgstr "Lejo dërgues të gjetur në libër/dosje adresash"
+msgstr "Vetëm për dërgues të gjetur në libër/dosje adresash"
 
 #: src/plugins/dillo/dillo_prefs.c:202 src/plugins/fancy/fancy_prefs.c:292
-#, fuzzy
 msgid "Select ..."
-msgstr "Përzgjidhni…"
+msgstr " Përzgjidhni …"
 
 #: src/plugins/dillo/dillo_prefs.c:223
 msgid "Full window mode (hide controls)"
-msgstr ""
+msgstr "Mënyra “dritare e plotë” (fshihi kontrollet)"
 
 #: src/plugins/dillo/dillo_prefs.c:229
 msgid "Equivalent to Dillo's '--fullwindow' option"
-msgstr ""
+msgstr "E barasvlershme me mundësinë '--fullwindow' të Dillo-s"
 
 #: src/plugins/dillo/dillo_viewer.c:44
-#, fuzzy
 msgid "Dillo HTML Viewer"
-msgstr "Fancy HTML Viewer"
+msgstr "Parës HTML-je i Dillo-s"
 
 #: src/plugins/dillo/dillo_viewer.c:304
 msgid "Can't find the dillo executable in PATH. Is it installed?"
-msgstr ""
+msgstr "S’gjendet dot i ekzekutueshmi dillo te PATH. Është i instaluar?"
 
 #: src/plugins/dillo/dillo_viewer.c:331
-#, fuzzy
 msgid ""
 "This plugin renders HTML mail using the Dillo web browser.\n"
 "\n"
 "Options can be found in '/Configuration/Preferences/Plugins/Dillo Browser'."
 msgstr ""
-"Kjo shtojcë e rikrijon mesazhin HTML duke përdorur bibliotekën WebKit %d.%d."
-"%d.\n"
+"Kjo shtojcë e rikrijon mesazhin HTML duke përdorur shfletuesin Dillo.\n"
 "\n"
-"Si parazgjedhje, krejt lënda e largët bllokohet.\n"
-"\n"
-"Mundësitë mund të gjenden te '/Formësim/Parapëlqime/Shtojca/Fancy'."
+"Mundësitë mund të gjenden te '/Formësim/Parapëlqime/Shtojca/Shfletuesi "
+"Dillo'."
 
 #: src/plugins/fancy/fancy_prefs.c:183
 msgid "Display images"
@@ -11163,30 +11187,30 @@ msgstr ""
 msgid "Don't check for keywords when forwarding or redirecting messages"
 msgstr "Mos kërko për fjalëkyçe, kur përcillen, apo ridrejtohen mesazhe"
 
-#: src/plugins/libravatar/libravatar.c:334
-#: src/plugins/libravatar/libravatar.c:399
-#: src/plugins/libravatar/libravatar.c:459
-#: src/plugins/libravatar/libravatar_prefs.c:571
+#: src/plugins/libravatar/libravatar.c:347
+#: src/plugins/libravatar/libravatar.c:412
+#: src/plugins/libravatar/libravatar.c:472
+#: src/plugins/libravatar/libravatar_prefs.c:591
 msgid "Libravatar"
 msgstr "Libravatar"
 
-#: src/plugins/libravatar/libravatar.c:341
+#: src/plugins/libravatar/libravatar.c:354
 msgid "Failed to register avatar header update hook"
 msgstr "S’u arrit të regjistrohej grremç përditësimi kryesh avatari"
 
-#: src/plugins/libravatar/libravatar.c:350
+#: src/plugins/libravatar/libravatar.c:363
 msgid "Failed to register avatar image render hook"
 msgstr "S’u arrit të regjistrohej grremç vizatimi figure avatari"
 
-#: src/plugins/libravatar/libravatar.c:356
+#: src/plugins/libravatar/libravatar.c:369
 msgid "Failed to create avatar image cache directory"
 msgstr "S’u arrit të krijohej drejtori fshehtine figurash avatarësh"
 
-#: src/plugins/libravatar/libravatar.c:366
+#: src/plugins/libravatar/libravatar.c:379
 msgid "Failed to load missing items cache"
 msgstr "S’u arrit të ngarkohej fshehtinë objektesh që mungojnë"
 
-#: src/plugins/libravatar/libravatar.c:409
+#: src/plugins/libravatar/libravatar.c:422
 msgid ""
 "Display libravatar profiles' images for mail messages. More info about "
 "libravatar at https://libravatar.org/. If you have a gravatar.com profile "
@@ -11217,40 +11241,40 @@ msgstr ""
 "\n"
 "Idetë janë të mirëpritura te <ricardo@mones.org>."
 
-#: src/plugins/libravatar/libravatar_prefs.c:146
+#: src/plugins/libravatar/libravatar_prefs.c:152
 msgid "Error reading cache stats"
 msgstr "Gabim në lexim statistikash fshehtine"
 
-#: src/plugins/libravatar/libravatar_prefs.c:149
+#: src/plugins/libravatar/libravatar_prefs.c:155
 #, c-format
 msgid "Using %s in %d files, %d directories, %d others and %d errors"
 msgstr ""
 "Me përdorim të %s në %d kartela, %d drejtori, %d të tjera dhe %d gabime"
 
-#: src/plugins/libravatar/libravatar_prefs.c:163
+#: src/plugins/libravatar/libravatar_prefs.c:169
 #, c-format
 msgid "Using %s in %d files, %d directories and %d others"
 msgstr "Me përdorim të %s në %d kartela, %d drejtori dhe %d të tjera"
 
-#: src/plugins/libravatar/libravatar_prefs.c:177
+#: src/plugins/libravatar/libravatar_prefs.c:183
 msgid "Clear icon cache"
 msgstr "Spastro fshehtinë ikonash"
 
-#: src/plugins/libravatar/libravatar_prefs.c:178
+#: src/plugins/libravatar/libravatar_prefs.c:184
 msgid "Are you sure you want to remove all cached avatar icons?"
 msgstr ""
 "Jeni i sigurt se doni të hiqen krejt ikonat e avatareve të ruajtura në "
 "fshehtinë?"
 
-#: src/plugins/libravatar/libravatar_prefs.c:191
+#: src/plugins/libravatar/libravatar_prefs.c:197
 msgid "Not enough memory for operation"
 msgstr "S’ka kujtesë të mjaftueshme për veprimin"
 
-#: src/plugins/libravatar/libravatar_prefs.c:197
+#: src/plugins/libravatar/libravatar_prefs.c:203
 msgid "Icon cache successfully cleared!"
 msgstr "Fshehtina e ikonave u spastrua me sukses!"
 
-#: src/plugins/libravatar/libravatar_prefs.c:198
+#: src/plugins/libravatar/libravatar_prefs.c:204
 #, fuzzy, c-format
 msgid ""
 "Icon cache successfully cleared:\n"
@@ -11261,11 +11285,11 @@ msgstr ""
 "â€¢ U hoqën %u zëra që mungonin.\n"
 "â€¢ U hoqën %u kartela."
 
-#: src/plugins/libravatar/libravatar_prefs.c:206
+#: src/plugins/libravatar/libravatar_prefs.c:212
 msgid "Error clearing icon cache."
 msgstr "Gabim në spastrim fshehtine ikonash."
 
-#: src/plugins/libravatar/libravatar_prefs.c:207
+#: src/plugins/libravatar/libravatar_prefs.c:213
 #, fuzzy, c-format
 msgid ""
 "Errors clearing icon cache:\n"
@@ -11280,96 +11304,96 @@ msgstr ""
 "â€¢ S’u arrit të lexohen %u kartela.\n"
 "â€¢ S’u hoqën dot %u kartela."
 
-#: src/plugins/libravatar/libravatar_prefs.c:229
+#: src/plugins/libravatar/libravatar_prefs.c:235
 msgid "_Use cached icons"
 msgstr "_Përdor ikona të ruajtura në fshehtinë"
 
-#: src/plugins/libravatar/libravatar_prefs.c:230
+#: src/plugins/libravatar/libravatar_prefs.c:236
 msgid ""
 "Keep icons on disk for reusing instead of making another network request"
 msgstr ""
 "Mbajini ikonat në disk, për ripërdorim, në vend se të bëhet edhe një tjetër "
 "kërkesë në rrjet"
 
-#: src/plugins/libravatar/libravatar_prefs.c:245
+#: src/plugins/libravatar/libravatar_prefs.c:251
 msgid "Cache refresh interval"
 msgstr "Interval rifreskimi fshehtine"
 
-#: src/plugins/libravatar/libravatar_prefs.c:245
-#: src/plugins/vcalendar/vcal_prefs.c:324 src/prefs_account.c:1697
+#: src/plugins/libravatar/libravatar_prefs.c:251
+#: src/plugins/vcalendar/vcal_prefs.c:338 src/prefs_account.c:1697
 #: src/prefs_account.c:1874 src/prefs_matcher.c:354 src/prefs_receive.c:180
 msgid "hours"
 msgstr "orë"
 
-#: src/plugins/libravatar/libravatar_prefs.c:323
+#: src/plugins/libravatar/libravatar_prefs.c:329
 msgid "Mystery man"
 msgstr "Person i mistershëm"
 
-#: src/plugins/libravatar/libravatar_prefs.c:324
+#: src/plugins/libravatar/libravatar_prefs.c:330
 msgid "Identicon"
 msgstr "Identikon"
 
-#: src/plugins/libravatar/libravatar_prefs.c:325
+#: src/plugins/libravatar/libravatar_prefs.c:331
 msgid "MonsterID"
 msgstr "MonsterID"
 
-#: src/plugins/libravatar/libravatar_prefs.c:326
+#: src/plugins/libravatar/libravatar_prefs.c:332
 msgid "Wavatar"
 msgstr "Wavatar"
 
-#: src/plugins/libravatar/libravatar_prefs.c:327
+#: src/plugins/libravatar/libravatar_prefs.c:333
 msgid "Retro"
 msgstr "Retro"
 
-#: src/plugins/libravatar/libravatar_prefs.c:328
+#: src/plugins/libravatar/libravatar_prefs.c:334
 msgid "Robohash"
 msgstr "Robohash"
 
-#: src/plugins/libravatar/libravatar_prefs.c:329
+#: src/plugins/libravatar/libravatar_prefs.c:335
 msgid "Pagan"
 msgstr "Pagan"
 
-#: src/plugins/libravatar/libravatar_prefs.c:330
+#: src/plugins/libravatar/libravatar_prefs.c:336
 msgid "Custom URL"
 msgstr "URL Vetjake"
 
-#: src/plugins/libravatar/libravatar_prefs.c:333
+#: src/plugins/libravatar/libravatar_prefs.c:339
 msgid "A blank image"
 msgstr "Figurë e zbrazët"
 
-#: src/plugins/libravatar/libravatar_prefs.c:334
+#: src/plugins/libravatar/libravatar_prefs.c:340
 msgid "The unobtrusive low-contrast greyish silhouette"
 msgstr "Një siluetë paksa gri, me kontrast të ulët, që s’bie në sy"
 
-#: src/plugins/libravatar/libravatar_prefs.c:335
+#: src/plugins/libravatar/libravatar_prefs.c:341
 msgid "A generated geometric pattern"
 msgstr "Një rregullsi gjeometrike e prodhuar"
 
-#: src/plugins/libravatar/libravatar_prefs.c:336
+#: src/plugins/libravatar/libravatar_prefs.c:342
 msgid "A generated full-body monster"
 msgstr "Një përbindësh, i plotë, i prodhuar"
 
-#: src/plugins/libravatar/libravatar_prefs.c:337
+#: src/plugins/libravatar/libravatar_prefs.c:343
 msgid "A generated almost unique face"
 msgstr "Një fytyrë thuajse unike e prodhuar"
 
-#: src/plugins/libravatar/libravatar_prefs.c:338
+#: src/plugins/libravatar/libravatar_prefs.c:344
 msgid "A generated 8-bit arcade-style pixelated image"
 msgstr "Një figurë 8-bit e pikselizuar, në stil “arcade”, e prodhuar"
 
-#: src/plugins/libravatar/libravatar_prefs.c:339
+#: src/plugins/libravatar/libravatar_prefs.c:345
 msgid "A generated robotic character"
 msgstr "Një personazh robotik i prodhuar"
 
-#: src/plugins/libravatar/libravatar_prefs.c:340
+#: src/plugins/libravatar/libravatar_prefs.c:346
 msgid "A generated retro adventure game character"
 msgstr "Një personazh loje të dikurshme aventurash i prodhuar"
 
-#: src/plugins/libravatar/libravatar_prefs.c:341
+#: src/plugins/libravatar/libravatar_prefs.c:347
 msgid "Redirect to a user provided URL"
 msgstr "Bëj ridrejtim për te një URL e dhënë nga përdoruesi"
 
-#: src/plugins/libravatar/libravatar_prefs.c:355
+#: src/plugins/libravatar/libravatar_prefs.c:361
 msgid ""
 "Enter the URL you want to be redirected when no user icon is available. "
 "Leave an empty URL to use the default libravatar orange icon"
@@ -11378,11 +11402,11 @@ msgstr ""
 "të zbrazët URL-në, që të përdoret ikona parazgjedhje portokalli e libravatar-"
 "it"
 
-#: src/plugins/libravatar/libravatar_prefs.c:405
+#: src/plugins/libravatar/libravatar_prefs.c:412
 msgid "_Allow redirects to other sites"
 msgstr "_Lejo ridrejtime për te sajte të tjerë"
 
-#: src/plugins/libravatar/libravatar_prefs.c:406
+#: src/plugins/libravatar/libravatar_prefs.c:413
 msgid ""
 "Follow redirect responses received from libravatar server to other avatar "
 "services like gravatar.com"
@@ -11390,24 +11414,35 @@ msgstr ""
 "Ndiq përgjigje ridrejtimi, të marra nga shërbyes libravatar, për te shërbime "
 "të tjera avatarësh, bie fjala, gravatar.com"
 
-#: src/plugins/libravatar/libravatar_prefs.c:415
+#: src/plugins/libravatar/libravatar_prefs.c:422
 msgid "_Enable federated servers"
 msgstr "_Aktivizoni shërbyes të federuar"
 
-#: src/plugins/libravatar/libravatar_prefs.c:416
+#: src/plugins/libravatar/libravatar_prefs.c:423
 msgid "Try to get avatar from sender's domain libravatar server"
 msgstr ""
 "Provo të marrësh avatar nga shërbyes libravatar i përkatësisë së dërguesit"
 
-#: src/plugins/libravatar/libravatar_prefs.c:433
+#: src/plugins/libravatar/libravatar_prefs.c:430
+msgid "Only contact federated servers on _public addresses"
+msgstr ""
+
+#: src/plugins/libravatar/libravatar_prefs.c:431
+msgid ""
+"Don't connect to a federated server whose address is local (loopback, "
+"private network, link-local): the sender's domain chooses that server. "
+"Behind a proxy on a local address, federated avatars are then not fetched"
+msgstr ""
+
+#: src/plugins/libravatar/libravatar_prefs.c:451
 msgid "Request timeout"
 msgstr "Mbarim kohe për kërkesën"
 
-#: src/plugins/libravatar/libravatar_prefs.c:433
+#: src/plugins/libravatar/libravatar_prefs.c:451
 msgid "second(s)"
 msgstr "sekondë(a)"
 
-#: src/plugins/libravatar/libravatar_prefs.c:434
+#: src/plugins/libravatar/libravatar_prefs.c:452
 msgid ""
 "Set to 0 to use global socket I/O timeout. Maximum value must be also less "
 "than global socket I/O timeout"
@@ -11415,15 +11450,15 @@ msgstr ""
 "Që të përdore kohëmbarim global I/O socket-i, vëreni si 0. Edhe vlera "
 "maksimum duhet të jetë më pak se kohëmbarim global I/O socket-i"
 
-#: src/plugins/libravatar/libravatar_prefs.c:480
+#: src/plugins/libravatar/libravatar_prefs.c:498
 msgid "Icon cache"
 msgstr "Fshehtinë ikonash"
 
-#: src/plugins/libravatar/libravatar_prefs.c:484
+#: src/plugins/libravatar/libravatar_prefs.c:502
 msgid "Default missing icon mode"
 msgstr "Mënyrë parazgjedhje për ikona që mungojnë"
 
-#: src/plugins/libravatar/libravatar_prefs.c:488
+#: src/plugins/libravatar/libravatar_prefs.c:506
 msgid "Network"
 msgstr "Rrjet"
 
@@ -11554,7 +11589,7 @@ msgstr "S’ka metodë mirëfilltësimi"
 msgid "sending error on Sieve session: %s\n"
 msgstr "gabim dërgimi në sesion Sieve: %s\n"
 
-#: src/plugins/managesieve/sieve_editor.c:81 src/summaryview.c:5832
+#: src/plugins/managesieve/sieve_editor.c:81 src/summaryview.c:5892
 msgid "_Filter"
 msgstr "_Filtroji"
 
@@ -11743,16 +11778,16 @@ msgid "Specify authentication"
 msgstr "Përcaktoni mirëfilltësim"
 
 #: src/plugins/managesieve/sieve_prefs.c:236
-#: src/plugins/vcalendar/vcal_prefs.c:392
-#: src/plugins/vcalendar/vcal_prefs.c:511 src/prefs_account.c:1473
+#: src/plugins/vcalendar/vcal_prefs.c:406
+#: src/plugins/vcalendar/vcal_prefs.c:525 src/prefs_account.c:1473
 #: src/prefs_account.c:2096
 msgid "User ID"
 msgstr "ID Përdoruesi"
 
 #: src/plugins/managesieve/sieve_prefs.c:246
 #: src/plugins/rssyl/rssyl_feed_props.c:370
-#: src/plugins/vcalendar/vcal_prefs.c:400
-#: src/plugins/vcalendar/vcal_prefs.c:519 src/prefs_account.c:1478
+#: src/plugins/vcalendar/vcal_prefs.c:414
+#: src/plugins/vcalendar/vcal_prefs.c:533 src/prefs_account.c:1478
 #: src/prefs_account.c:2119 src/prefs_account.c:3070 src/prefs_account.c:3103
 #: src/prefs_account.c:3306 src/prefs_proxy.c:133
 msgid "Password"
@@ -12244,7 +12279,7 @@ msgstr "Strehëemër:Portë e shërbyesit LCDd"
 
 #: src/plugins/notification/notification_prefs.c:1605
 msgid "Enable Trayicon"
-msgstr ""
+msgstr "Aktivizo ikonë paneli"
 
 #: src/plugins/notification/notification_prefs.c:1621
 msgid "Hide at start-up"
@@ -13778,7 +13813,7 @@ msgstr ""
 "autori i prurjes ndryshon titullin e saj"
 
 #: src/plugins/rssyl/rssyl_feed_props.c:340
-#: src/plugins/vcalendar/vcal_prefs.c:594
+#: src/plugins/vcalendar/vcal_prefs.c:608
 msgid "Verify TLS certificate validity"
 msgstr "Verifiko vlefshmëri dëshmie TLS"
 
@@ -13841,13 +13876,12 @@ msgid ""
 "header set in '/Configuration/Preferences/Plugins/RSSyl' will be used"
 msgstr ""
 "Krye specifike Agjent-Përdoruesi për t’u përdorur për këtë prurje. Në u "
-"lëntë e zbrazët, do të përdoren krye Agjen-Përdoruesi të caktuara te '/"
+"lëntë e zbrazët, do të përdoren krye Agjent-Përdoruesi të caktuara te '/"
 "Formësim/Parapëlqime/Shtojca/RSSyl'"
 
 #: src/plugins/rssyl/rssyl_feed_props.c:532
-#, fuzzy
 msgid "Feed"
-msgstr "Prurjet e Mia"
+msgstr "Prurje"
 
 #: src/plugins/rssyl/rssyl_gtk.c:44
 msgid "_Refresh feed"
@@ -13914,7 +13948,7 @@ msgstr "Rifresko krejt prurjet gjatë nisjes"
 #: src/plugins/rssyl/rssyl_prefs.c:197
 msgid "Refresh all skips feeds programmed to be refreshed manually"
 msgstr ""
-"“Rifrekoji krejt” anashkalon prurje të programuara për t’u rifreskuar dorazi"
+"“Rifreskoji krejt” anashkalon prurje të programuara për t’u rifreskuar dorazi"
 
 #: src/plugins/rssyl/rssyl_prefs.c:206
 msgid "Verify TLS certificates validity for new feeds"
@@ -13959,9 +13993,8 @@ msgid "Security and privacy"
 msgstr "Siguri dhe privatësi"
 
 #: src/plugins/rssyl/rssyl_subscribe.c:75
-#, fuzzy
 msgid "Claws Mail needs network access in order to subscribe to the feed."
-msgstr "Që të përditësojë prurjen, Claws Mail lyp hyrje në rrjet."
+msgstr "Që të mund të pajtoheni te prurja, Claws Mail lyp hyrje në rrjet."
 
 #: src/plugins/rssyl/rssyl_subscribe.c:164
 #, c-format
@@ -14076,7 +14109,6 @@ msgstr ""
 "diagnostikimit.\n"
 
 #: src/plugins/smime/plugin.c:61
-#, fuzzy
 msgid ""
 "This plugin handles S/MIME signed and/or encrypted mails. You can decrypt "
 "mails, verify signatures or sign and encrypt your own mails.\n"
@@ -14099,7 +14131,7 @@ msgstr ""
 "Mund të shfshehtëzoni mesazhe, të verifikoni nënshkrime ose të nënshkruani "
 "dhe fshehtëzoni mesazhet tuaj.\n"
 "\n"
-"Mund të përzgjidhet që nga Sistem Parazgjedhje Privatësie, te '/Formësim/"
+"Mund të përzgjidhet si Sistemi Parazgjedhje i Privatësisë, te '/Formësim/"
 "[Parapëlqime Llogarie]/Privatësi' dhe, kur hartohet një mesazh, që nga '/"
 "Mundësi/Sistem Privatësie'.\n"
 "\n"
@@ -14109,7 +14141,7 @@ msgstr ""
 "\n"
 "Informacion se si të bëhen dëshmi S/MIME të funksionojnë me GPGSM mund të "
 "gjendet te:\n"
-"http://www.claws-mail.org/faq/index.php/S/MIME_howto\n"
+"https://www.claws-mail.org/faq/index.php/S/MIME_howto\n"
 "\n"
 "GPGME është e drejtë kopjimi 2001 nga Werner Koch <dd9jn@gnu.org>."
 
@@ -14343,7 +14375,7 @@ msgid ""
 "%s\n"
 msgstr ""
 "\n"
-"Claws Mail TNEF parser:\n"
+"Trajtues Claws Mail TNEF-i:\n"
 "\n"
 "%s\n"
 
@@ -14367,7 +14399,7 @@ msgstr "S’u arrit të analizoheshin të dhëna VCard-i."
 #: src/plugins/tnef_parse/tnef_parse.c:448
 #: src/plugins/tnef_parse/tnef_parse.c:472
 msgid "TNEF Parser"
-msgstr "TNEF Parser"
+msgstr "Trajtues TNEF-i"
 
 #: src/plugins/tnef_parse/tnef_parse.c:477
 msgid ""
@@ -14553,7 +14585,7 @@ msgstr "Pranoje"
 
 #: src/plugins/vcalendar/vcalendar.c:387
 msgid "Tentatively accept"
-msgstr ""
+msgstr "Pranoje hëpërhë"
 
 #: src/plugins/vcalendar/vcalendar.c:388
 msgid "Decline"
@@ -14565,7 +14597,7 @@ msgstr "Keni një gjë Për Të Bërë."
 
 #: src/plugins/vcalendar/vcalendar.c:478 src/plugins/vcalendar/vcalendar.c:485
 #: src/plugins/vcalendar/vcalendar.c:490 src/plugins/vcalendar/vcalendar.c:498
-#: src/plugins/vcalendar/vcalendar.c:507 src/plugins/vcalendar/vcalendar.c:716
+#: src/plugins/vcalendar/vcalendar.c:507 src/plugins/vcalendar/vcalendar.c:751
 msgid "Details follow:"
 msgstr "Vijojnë hollësitë:"
 
@@ -14593,11 +14625,15 @@ msgstr "(kjo veprimtari përsëritet)"
 msgid "(this event is part of a recurring event)"
 msgstr "(kjo veprimtari është pjesë e një veprimtarie që përsëritet)"
 
-#: src/plugins/vcalendar/vcalendar.c:715
+#: src/plugins/vcalendar/vcalendar.c:705
+msgid "Received changes to your meeting are not applied."
+msgstr ""
+
+#: src/plugins/vcalendar/vcalendar.c:750
 msgid "You have received an answer to an unknown meeting proposal."
 msgstr "Keni marrë një përgjigje për një propozim të panjohur takimi."
 
-#: src/plugins/vcalendar/vcalendar.c:719
+#: src/plugins/vcalendar/vcalendar.c:754
 #, c-format
 msgid ""
 "You have received an answer to a meeting proposal.\n"
@@ -14606,35 +14642,42 @@ msgstr ""
 "Keni marrë një përgjigje për një propozim takimi.\n"
 "%s ka %s ftesën, hollësitë e së cilës vijojnë:"
 
-#: src/plugins/vcalendar/vcalendar.c:800
+#: src/plugins/vcalendar/vcalendar.c:768
+#, c-format
+msgid ""
+"This answer is not applied: its sender was not invited.\n"
+"%s"
+msgstr ""
+
+#: src/plugins/vcalendar/vcalendar.c:847
 msgid "Error - could not get the calendar MIME part."
 msgstr "Gabim - s’u mor dot pjesë kalendari MIME."
 
-#: src/plugins/vcalendar/vcalendar.c:807
+#: src/plugins/vcalendar/vcalendar.c:854
 msgid "Error - no calendar part found."
 msgstr "Gabim - s’u gjet pjesë kalendari."
 
-#: src/plugins/vcalendar/vcalendar.c:821
+#: src/plugins/vcalendar/vcalendar.c:868
 msgid "Error - Unknown calendar component type."
 msgstr "Gabim - Lloj i panjohur përbërësi kalendari."
 
-#: src/plugins/vcalendar/vcalendar.c:955
+#: src/plugins/vcalendar/vcalendar.c:1002
 msgid "Send a notification to the attendees"
 msgstr "Dërgoju pjesëmarrësve një njoftim"
 
-#: src/plugins/vcalendar/vcalendar.c:964
+#: src/plugins/vcalendar/vcalendar.c:1011
 msgid "Cancel meeting"
 msgstr "Anuloje takimin"
 
-#: src/plugins/vcalendar/vcalendar.c:965
+#: src/plugins/vcalendar/vcalendar.c:1012
 msgid "Are you sure you want to cancel this meeting?"
 msgstr "Jeni i sigurt se doni të anulohet ky takim?"
 
-#: src/plugins/vcalendar/vcalendar.c:1060
+#: src/plugins/vcalendar/vcalendar.c:1107
 msgid "No account found"
 msgstr "S’u gjet llogari"
 
-#: src/plugins/vcalendar/vcalendar.c:1061
+#: src/plugins/vcalendar/vcalendar.c:1108
 msgid ""
 "You have no account matching any attendee.\n"
 "Do you want to reply anyway?"
@@ -14642,68 +14685,68 @@ msgstr ""
 "S’keni llogari me përputhje me ndonjë pjesëmarrës.\n"
 "Doni të përgjigjeni, sido qoftë?"
 
-#: src/plugins/vcalendar/vcalendar.c:1063
+#: src/plugins/vcalendar/vcalendar.c:1110
 msgid "Reply anyway"
 msgstr "Përgjigjuni, sido qoftë"
 
-#: src/plugins/vcalendar/vcalendar.c:1195
+#: src/plugins/vcalendar/vcalendar.c:1242
 msgid "Answer"
 msgstr "Përgjigjuni"
 
-#: src/plugins/vcalendar/vcalendar.c:1196
+#: src/plugins/vcalendar/vcalendar.c:1243
 msgid "Edit meeting..."
 msgstr "Përpunoni takim…"
 
-#: src/plugins/vcalendar/vcalendar.c:1197
+#: src/plugins/vcalendar/vcalendar.c:1244
 msgid "Cancel meeting..."
 msgstr "Anulojeni takimin…"
 
-#: src/plugins/vcalendar/vcalendar.c:1198
+#: src/plugins/vcalendar/vcalendar.c:1245
 msgid "Launch website"
 msgstr "Hidhni në qarkullim sajtin"
 
-#: src/plugins/vcalendar/vcalendar.c:1202
+#: src/plugins/vcalendar/vcalendar.c:1249
 msgid "You are already busy at this time."
 msgstr "Jeni tashmë i zënë në këtë kohë."
 
-#: src/plugins/vcalendar/vcalendar.c:1249
+#: src/plugins/vcalendar/vcalendar.c:1296
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1639
 msgid "Event:"
 msgstr "Veprimtari:"
 
-#: src/plugins/vcalendar/vcalendar.c:1250
+#: src/plugins/vcalendar/vcalendar.c:1297
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1615
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1628
 msgid "Organizer:"
 msgstr "Organizues:"
 
-#: src/plugins/vcalendar/vcalendar.c:1251
+#: src/plugins/vcalendar/vcalendar.c:1298
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1619
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1630
 msgid "Location:"
 msgstr "Vend:"
 
-#: src/plugins/vcalendar/vcalendar.c:1252
+#: src/plugins/vcalendar/vcalendar.c:1299
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1616
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1629
 msgid "Summary:"
 msgstr "Përmbledhje:"
 
-#: src/plugins/vcalendar/vcalendar.c:1253
+#: src/plugins/vcalendar/vcalendar.c:1300
 msgid "Starting:"
 msgstr "Fillon më:"
 
-#: src/plugins/vcalendar/vcalendar.c:1254
+#: src/plugins/vcalendar/vcalendar.c:1301
 msgid "Ending:"
 msgstr "Përfundon më:"
 
-#: src/plugins/vcalendar/vcalendar.c:1256
+#: src/plugins/vcalendar/vcalendar.c:1303
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1621
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:1632
 msgid "Attendees:"
 msgstr "Pjesëmarrës:"
 
-#: src/plugins/vcalendar/vcalendar.c:1258
+#: src/plugins/vcalendar/vcalendar.c:1305
 msgid "Action:"
 msgstr "Veprim:"
 
@@ -14865,7 +14908,7 @@ msgstr "u pranua"
 
 #: src/plugins/vcalendar/vcal_manager.c:111
 msgid "tentatively accepted"
-msgstr ""
+msgstr "pranuar hëpërhë"
 
 #: src/plugins/vcalendar/vcal_manager.c:112
 msgid "declined"
@@ -14921,7 +14964,7 @@ msgstr "Hedhur Poshtë: "
 
 #: src/plugins/vcalendar/vcal_manager.c:1294
 msgid "Tentatively Accepted: "
-msgstr ""
+msgstr "Pranuar Hëpërhë: "
 
 #: src/plugins/vcalendar/vcal_meeting_gtk.c:321
 msgid "Individual"
@@ -15224,84 +15267,84 @@ msgstr "S’u eksportuan dot hollësi i lirë/i zënë."
 msgid "Couldn't export free/busy to '%s'\n"
 msgstr "S’u eksportuan dot i lirë/i zënë si “%s”\n"
 
-#: src/plugins/vcalendar/vcal_prefs.c:301
+#: src/plugins/vcalendar/vcal_prefs.c:315
 msgid "Reminders"
 msgstr "Kujtues"
 
-#: src/plugins/vcalendar/vcal_prefs.c:310
+#: src/plugins/vcalendar/vcal_prefs.c:324
 msgid "Alert me"
 msgstr "Sinjalizomë"
 
-#: src/plugins/vcalendar/vcal_prefs.c:339
+#: src/plugins/vcalendar/vcal_prefs.c:353
 msgid "minutes before an event"
 msgstr "minuta para një veprimtarie"
 
-#: src/plugins/vcalendar/vcal_prefs.c:362
+#: src/plugins/vcalendar/vcal_prefs.c:376
 msgid "Calendar export"
 msgstr "Eksportim kalendari"
 
-#: src/plugins/vcalendar/vcal_prefs.c:373
+#: src/plugins/vcalendar/vcal_prefs.c:387
 msgid "Automatically export calendar to"
 msgstr "Eksporto automatikisht kalendar te"
 
-#: src/plugins/vcalendar/vcal_prefs.c:382
-#: src/plugins/vcalendar/vcal_prefs.c:501
+#: src/plugins/vcalendar/vcal_prefs.c:396
+#: src/plugins/vcalendar/vcal_prefs.c:515
 msgid "You can export to a local file or URL"
 msgstr "Mund të eksportoni te një kartelë vendore, ose URL"
 
-#: src/plugins/vcalendar/vcal_prefs.c:384
+#: src/plugins/vcalendar/vcal_prefs.c:398
 msgid "Specify a local file or URL (http://server/path/file.ics)"
 msgstr "Tregoni një kartelë vendore, ose një URL (http://server/path/file.ics)"
 
-#: src/plugins/vcalendar/vcal_prefs.c:414
+#: src/plugins/vcalendar/vcal_prefs.c:428
 msgid "Include Webcal subscriptions in export"
 msgstr "Përfshi në eksportim pajtime Webcal"
 
-#: src/plugins/vcalendar/vcal_prefs.c:424
+#: src/plugins/vcalendar/vcal_prefs.c:438
 msgid "Command to run after calendar export"
 msgstr "Urdhër për t’u xhiruar pas një eksportim kalendari"
 
-#: src/plugins/vcalendar/vcal_prefs.c:453
+#: src/plugins/vcalendar/vcal_prefs.c:467
 msgid "Register Claws' calendar in XFCE's Orage clock"
 msgstr "Regjistro kalendarin e Claws-it te sahati Orage i XFCE-së"
 
-#: src/plugins/vcalendar/vcal_prefs.c:455
+#: src/plugins/vcalendar/vcal_prefs.c:469
 msgid "Allows Orage (version greater than 4.4) to see Claws Mail's calendar"
 msgstr ""
 "Lejon Orage (version më sipër se 4.4) të shohë kalendarin e Claws Mail-it"
 
-#: src/plugins/vcalendar/vcal_prefs.c:468
+#: src/plugins/vcalendar/vcal_prefs.c:482
 msgid "Export as GNOME shell calendar server"
 msgstr "Eksportojeni si një shërbyes kalendari shelli GNOME"
 
-#: src/plugins/vcalendar/vcal_prefs.c:470
+#: src/plugins/vcalendar/vcal_prefs.c:484
 msgid ""
 "Register D-Bus calendar server interface to export Claws Mail's calendar"
 msgstr ""
 "Regjistro ndërfaqe D-Bus shërbyesi kalendari për të eksportuar kalendar "
 "Claws Mail-i"
 
-#: src/plugins/vcalendar/vcal_prefs.c:480
+#: src/plugins/vcalendar/vcal_prefs.c:494
 msgid "Free/Busy information"
 msgstr "Informacion rreth i lirë/i zënë"
 
-#: src/plugins/vcalendar/vcal_prefs.c:492
+#: src/plugins/vcalendar/vcal_prefs.c:506
 msgid "Automatically export free/busy status to"
 msgstr "Eksporto automatikisht gjendje i lirë/i zënë te"
 
-#: src/plugins/vcalendar/vcal_prefs.c:503
+#: src/plugins/vcalendar/vcal_prefs.c:517
 msgid "Specify a local file or URL (http://server/path/file.ifb)"
 msgstr "Tregoni një kartelë vendore, ose një URL (http://server/path/file.ifb)"
 
-#: src/plugins/vcalendar/vcal_prefs.c:533
+#: src/plugins/vcalendar/vcal_prefs.c:547
 msgid "Command to run after free/busy status export"
 msgstr "Urdhër për t’u xhiruar pas eksportimi gjendjesh i lirë/i zënë"
 
-#: src/plugins/vcalendar/vcal_prefs.c:560
+#: src/plugins/vcalendar/vcal_prefs.c:574
 msgid "Get free/busy status of others from"
 msgstr "Merr për të tjerët gjendje i lirë/ i zënë nga"
 
-#: src/plugins/vcalendar/vcal_prefs.c:568
+#: src/plugins/vcalendar/vcal_prefs.c:582
 #, c-format
 msgid ""
 "Specify a local file or URL (http://server/path/file.ifb). Use %u for the "
@@ -15310,9 +15353,34 @@ msgstr ""
 "Tregoni një kartelë vendore, ose një URL (http://server/path/file.ifb). "
 "Përdorni %u për pjesën e majtë të adresës email, %d për përkatësinë"
 
-#: src/plugins/vcalendar/vcal_prefs.c:582
+#: src/plugins/vcalendar/vcal_prefs.c:596
 msgid "TLS options"
 msgstr "Mundësi TLS"
+
+#: src/plugins/vcalendar/vcal_prefs.c:615
+msgid "Received invitations and answers"
+msgstr ""
+
+#: src/plugins/vcalendar/vcal_prefs.c:622
+msgid "Ignore received updates to events I organize"
+msgstr ""
+
+#: src/plugins/vcalendar/vcal_prefs.c:628
+msgid ""
+"An event you organize then changes only when you edit it: received "
+"invitations or cancellations for it are shown but not applied. Anyone can "
+"send such a message, with you as the organizer"
+msgstr ""
+
+#: src/plugins/vcalendar/vcal_prefs.c:634
+msgid "Ignore answers from people who were not invited"
+msgstr ""
+
+#: src/plugins/vcalendar/vcal_prefs.c:640
+msgid ""
+"An answer to an event you organize is applied only if it comes from one of "
+"its attendees; otherwise the sender would be added to the attendees"
+msgstr ""
 
 #: src/pop.c:157
 msgid "Required APOP timestamp not found in greeting\n"
@@ -15670,18 +15738,16 @@ msgid "Signature separator"
 msgstr "Ndarës nënshkrimi"
 
 #: src/prefs_account.c:2511
-#, fuzzy
 msgid "Source"
-msgstr "Burime"
+msgstr "Burim"
 
 #: src/prefs_account.c:2526
 msgid "Command output"
 msgstr "Përfundim urdhri"
 
 #: src/prefs_account.c:2539 src/prefs_account.c:4924
-#, fuzzy
 msgid "Filepath"
-msgstr "Kartelë"
+msgstr "Shteg kartele"
 
 #: src/prefs_account.c:2560
 msgid "Automatically set the following addresses"
@@ -16160,9 +16226,8 @@ msgid "Delete action"
 msgstr "Fshije veprimin"
 
 #: src/prefs_actions.c:735
-#, fuzzy
 msgid "Do you really want to delete the selected actions?"
-msgstr "Doni vërtet të fshihet mesazhi i përzgjedhur?"
+msgstr "Doni vërtet të fshihen veprimet e përzgjedhur?"
 
 #: src/prefs_actions.c:736
 msgid "Do you really want to delete this action?"
@@ -16282,18 +16347,22 @@ msgid "for the text selection"
 msgstr "për tekstin e përzgjedhur"
 
 #: src/prefs_actions.c:1112
+msgid "for the words of the text selection, as separate arguments"
+msgstr ""
+
+#: src/prefs_actions.c:1113
 msgid "apply filtering actions between {} to selected messages"
 msgstr "apliko mbi mesazhet e përzgjedhur veprimet e filtrimit mes {}"
 
-#: src/prefs_actions.c:1113
+#: src/prefs_actions.c:1114
 msgid "for a literal %"
 msgstr ""
 
-#: src/prefs_actions.c:1123 src/prefs_themes.c:1170
+#: src/prefs_actions.c:1124 src/prefs_themes.c:1170
 msgid "Actions"
 msgstr "Veprime"
 
-#: src/prefs_actions.c:1124
+#: src/prefs_actions.c:1125
 msgid ""
 "The Actions feature is a way for the user to launch external commands to "
 "process a complete message file or just one of its parts."
@@ -16302,20 +16371,20 @@ msgstr ""
 "për të përpunuar një kartelë të plotë mesazhi, ose thjesht një nga pjesët e "
 "tij."
 
-#: src/prefs_actions.c:1211 src/prefs_filtering.c:2600
+#: src/prefs_actions.c:1212 src/prefs_filtering.c:2600
 #: src/prefs_template.c:1211
 msgid "D_uplicate"
 msgstr "_Përsëdyte"
 
-#: src/prefs_actions.c:1368
+#: src/prefs_actions.c:1369
 msgid "Current actions"
 msgstr "Veprime të tanishme"
 
-#: src/prefs_actions.c:1455
+#: src/prefs_actions.c:1456
 msgid "Entry was modified"
 msgstr "Zëri u ndryshua"
 
-#: src/prefs_actions.c:1456
+#: src/prefs_actions.c:1457
 msgid ""
 "Opening the filter action dialog will clear current modifications of the "
 "command-line."
@@ -16323,7 +16392,7 @@ msgstr ""
 "Hapja e dialogut të veprimeve të filtrimit do të spastrojë ndryshimet e "
 "tanishme të rreshtit të urdhrave."
 
-#: src/prefs_actions.c:1467 src/prefs_filtering.c:1758
+#: src/prefs_actions.c:1468 src/prefs_filtering.c:1758
 #: src/prefs_filtering.c:1816
 msgid "Action string is not valid."
 msgstr "Vargu i veprimit s’është i vlefshëm."
@@ -16642,7 +16711,7 @@ msgstr "Ridrejtoje"
 #: src/prefs_filtering_action.c:186 src/prefs_filtering_action.c:187
 #: src/prefs_filtering_action.c:1411 src/prefs_matcher.c:669
 #: src/prefs_summaries.c:711 src/prefs_summary_column.c:86
-#: src/summaryview.c:471
+#: src/summaryview.c:476
 msgid "Score"
 msgstr "Vlerësim"
 
@@ -16656,7 +16725,7 @@ msgstr "Caktojini vlerësim"
 
 #: src/prefs_filtering_action.c:188 src/prefs_filtering_action.c:189
 #: src/prefs_filtering_action.c:190 src/prefs_matcher.c:673
-#: src/prefs_summary_column.c:88 src/summaryview.c:473
+#: src/prefs_summary_column.c:88 src/summaryview.c:478
 msgid "Tags"
 msgstr "Etiketa"
 
@@ -16808,95 +16877,84 @@ msgid "Replace the selected rule in list with the rule above"
 msgstr "Zëvendësoje rregullin e përzgjedhur te lista me rregullin më sipër"
 
 #: src/prefs_filtering.c:580
-#, fuzzy
 msgid "Delete the selected rule(s) from the list"
-msgstr "Fshi nga lista rregullin e përzgjedhur"
+msgstr "Fshi nga lista rregullin(at) e përzgjedhur"
 
 #: src/prefs_filtering.c:629
 msgid "Previous match (Shift+Ctrl+G)"
-msgstr ""
+msgstr "Përkimi i mëparshëm (Shift+Ctrl+G)"
 
 #: src/prefs_filtering.c:639
 msgid "Next match (Ctrl+G)"
-msgstr ""
+msgstr "Përkimi pasues (Ctrl+G)"
 
 #: src/prefs_filtering.c:653
 msgid ""
 "Type to jump to the next matching rule; press Enter or Ctrl+G for the next "
 "match, Shift+Ctrl+G for the previous one"
 msgstr ""
+"Shtypni, që të kalohet te rregulli pasuese për përkime; shtypni tastin "
+"Enter, ose Ctrl+G për përkimin pasues, Shift+Ctrl+G për atë të mëparshmin"
 
 #: src/prefs_filtering.c:667
 msgid "Which column(s) to search in, and search options"
-msgstr ""
+msgstr "Te cila shtyllë(a) të kërkohet dhe mundësi kërkimi"
 
 #: src/prefs_filtering.c:671
-#, fuzzy
 msgid "Find:"
-msgstr "_Gjej"
+msgstr "Gjej:"
 
 #: src/prefs_filtering.c:713
-#, fuzzy
 msgid "Move the selected rule(s) to the top"
-msgstr "Shpjere rregullin e përzgjedhur në krye"
+msgstr "Shpjere rregullin(at) e përzgjedhur në krye"
 
 #: src/prefs_filtering.c:716
 msgid "Page u_p"
 msgstr "Tasti “Page u_p”"
 
 #: src/prefs_filtering.c:724
-#, fuzzy
 msgid "Move the selected rule(s) one page up"
-msgstr "Shpjere rregullin e përzgjedhur një faqe sipër"
+msgstr "Shpjere rregullin(at) e përzgjedhur një faqe sipër"
 
 #: src/prefs_filtering.c:733
-#, fuzzy
 msgid "Move the selected rule(s) up"
-msgstr "Shpjere më sipër rregullin e përzgjedhur"
+msgstr "Shpjere më sipër rregullin(at) e përzgjedhur"
 
 #: src/prefs_filtering.c:741
-#, fuzzy
 msgid "Move the selected rule(s) down"
-msgstr "Shpjere më poshtë rregullin e përzgjedhur"
+msgstr "Shpjere më poshtë rregullin(at) e përzgjedhur"
 
 #: src/prefs_filtering.c:744
 msgid "Page dow_n"
 msgstr "Tasti “Page dow_n”"
 
 #: src/prefs_filtering.c:752
-#, fuzzy
 msgid "Move the selected rule(s) one page down"
-msgstr "Shpjere rregullin e përzgjedhur pamjen një faqe më poshtë"
+msgstr "Shpjere rregullin(at) e përzgjedhur një faqe më poshtë"
 
 #: src/prefs_filtering.c:761
-#, fuzzy
 msgid "Move the selected rule(s) to the bottom"
-msgstr "Shpjere në fund rregullin e përzgjedhur"
+msgstr "Shpjere në fund rregullin(at) e përzgjedhur"
 
 #: src/prefs_filtering.c:1309 src/prefs_filtering.c:1411
-#, fuzzy
 msgid "No match"
-msgstr "jo i vëzhguar"
+msgstr "S’ka përkim"
 
 #: src/prefs_filtering.c:1351
 msgid "Invalid regular expression"
-msgstr ""
+msgstr "Shprehje e rregullt e pavlefshme"
 
 #: src/prefs_filtering.c:1485 src/prefs_matcher.c:783
-#, fuzzy
 msgid "Regular expression"
-msgstr ""
-"Gabim shprehjeje të rregullt (regexp):\n"
-"%s"
+msgstr "Shprehje e rregullt"
 
 #: src/prefs_filtering.c:1488 src/prefs_matcher.c:782
 msgid "Whole word match"
-msgstr ""
+msgstr "Përkim me tërë fjalën"
 
 #: src/prefs_filtering.c:1493
-#, fuzzy
 msgid "Remember search"
-msgstr "Mbaje mend këtë"
+msgstr "Mbaje mend kërkimin"
 
 #: src/prefs_filtering.c:1722 src/prefs_filtering.c:1808
 msgid "Condition string is not valid."
@@ -16915,9 +16973,8 @@ msgid "Delete rule"
 msgstr "Fshije rregullin"
 
 #: src/prefs_filtering.c:2165
-#, fuzzy
 msgid "Do you really want to delete the selected rules?"
-msgstr "Doni vërtet të fshihet mesazhi i përzgjedhur?"
+msgstr "Doni vërtet të fshihen rregullat e përzgjedhur?"
 
 #: src/prefs_filtering.c:2166
 msgid "Do you really want to delete this rule?"
@@ -16941,13 +16998,12 @@ msgstr ""
 "Lista e rregullave të filtrimit është ndryshuar. Të mbyllet, sido qoftë?"
 
 #: src/prefs_filtering.c:2604
-#, fuzzy
 msgid "E_nable"
-msgstr "Aktivizoje"
+msgstr "_Aktivizoje"
 
 #: src/prefs_filtering.c:2605
 msgid "D_isable"
-msgstr ""
+msgstr "_Çaktivizoje"
 
 #: src/prefs_filtering.c:2608
 msgid "Move one page up"
@@ -17159,7 +17215,7 @@ msgstr "Hidh tej fshehtinën"
 msgid "Do you really want to discard the local cached data for this folder?"
 msgstr "Doni të hidhen tej vërtet të dhëna fshehtine vendore për këtë dosje?"
 
-#: src/prefs_folder_item.c:2002 src/summaryview.c:8311
+#: src/prefs_folder_item.c:2002 src/summaryview.c:8375
 #, c-format
 msgid ""
 "Regular expression (regexp) error:\n"
@@ -17234,11 +17290,12 @@ msgstr "Klikimi mbi figurën aktivizon/çaktivizon ripërmasimin"
 
 #: src/prefs_image_viewer.c:92
 msgid "Fit image"
-msgstr ""
+msgstr "Vëre figurën sa ta nxërë"
 
 #: src/prefs_image_viewer.c:96
 msgid "Right-clicking image toggles fitting height/width"
 msgstr ""
+"Djathtasklikimi i figurës ndërron përshtatjen sipas lartësisë/gjerësisë"
 
 #: src/prefs_image_viewer.c:99
 msgid "Height"
@@ -17447,14 +17504,12 @@ msgid "doesn't contain"
 msgstr "s’përmban"
 
 #: src/prefs_matcher.c:393
-#, fuzzy
 msgid "exists"
-msgstr "Tema ekziston"
+msgstr "ekziston"
 
 #: src/prefs_matcher.c:394
-#, fuzzy
 msgid "doesn't exist"
-msgstr ": Kartela s’ekziston"
+msgstr "s’ekziston"
 
 #: src/prefs_matcher.c:420
 msgid "headers part"
@@ -17472,11 +17527,11 @@ msgstr "pjesë lënde"
 msgid "whole message"
 msgstr "krejt mesazhi"
 
-#: src/prefs_matcher.c:429 src/summaryview.c:6559
+#: src/prefs_matcher.c:429 src/summaryview.c:6619
 msgid "Marked"
 msgstr "Me shenjë"
 
-#: src/prefs_matcher.c:430 src/summaryview.c:6557
+#: src/prefs_matcher.c:430 src/summaryview.c:6617
 msgid "Deleted"
 msgstr "Të fshirë"
 
@@ -17484,11 +17539,11 @@ msgstr "Të fshirë"
 msgid "Replied"
 msgstr "Me përgjigje"
 
-#: src/prefs_matcher.c:432 src/summaryview.c:6551
+#: src/prefs_matcher.c:432 src/summaryview.c:6611
 msgid "Forwarded"
 msgstr "Të përcjellë"
 
-#: src/prefs_matcher.c:434 src/summaryview.c:6541 src/toolbar.c:525
+#: src/prefs_matcher.c:434 src/summaryview.c:6601 src/toolbar.c:525
 #: src/toolbar.c:1004 src/toolbar.c:2383
 msgid "Spam"
 msgstr "Të padëshiruar"
@@ -17497,7 +17552,7 @@ msgstr "Të padëshiruar"
 msgid "Has attachment"
 msgstr "Ka bashkëngjitje"
 
-#: src/prefs_matcher.c:436 src/summaryview.c:6577
+#: src/prefs_matcher.c:436 src/summaryview.c:6637
 msgid "Signed"
 msgstr "Të nënshkruar"
 
@@ -17991,12 +18046,12 @@ msgstr "Rreshta të hequr"
 #: src/prefs_msg_colors.c:343
 msgctxt "Tooltip and Dialog title"
 msgid "Pick color for hunk lines"
-msgstr "Zgjidhni ngjyrë për rreshta të gjerë"
+msgstr "Zgjidhni ngjyrë për rreshta dallimesh"
 
 #. TRANSLATORS: A hunk is a section of the patch indicating how the files differ
 #: src/prefs_msg_colors.c:347
 msgid "Hunk lines"
-msgstr "Rreshta të gjerë"
+msgstr "Rreshta dallimesh"
 
 #: src/prefs_msg_colors.c:349 src/prefs_summaries.c:512
 msgid "Message list"
@@ -18465,8 +18520,8 @@ msgstr ""
 "Përcaktoni “Content-Transfer-Encoding” të përdorur kur lënda e mesazhit "
 "përmban shenja jo-ASCII"
 
-#: src/prefs_send.c:412 src/send_message.c:527 src/send_message.c:531
-#: src/send_message.c:536
+#: src/prefs_send.c:412 src/send_message.c:528 src/send_message.c:532
+#: src/send_message.c:537
 msgid "Sending"
 msgstr "Dërgim"
 
@@ -18719,7 +18774,7 @@ msgstr "Dërguesin shfaqe duke përdorur libër adresash"
 
 #: src/prefs_summaries.c:655
 msgid "Thread using subject in addition to standard headers"
-msgstr "Thread using subject in addition to standard headers"
+msgstr ""
 
 #: src/prefs_summaries.c:659
 msgid "Execute immediately when moving or deleting messages"
@@ -18940,9 +18995,8 @@ msgid "Delete template"
 msgstr "Fshije gjedhen"
 
 #: src/prefs_template.c:932
-#, fuzzy
 msgid "Do you really want to delete the selected templates?"
-msgstr "Doni vërtet të fshihet mesazhi i përzgjedhur?"
+msgstr "Doni vërtet të fshihen gjedhet e përzgjedhura?"
 
 #: src/prefs_template.c:933
 msgid "Do you really want to delete this template?"
@@ -19657,73 +19711,73 @@ msgstr "S’u arrit të ekzekutohet urdhër: %s"
 msgid "Error occurred while executing command: %s"
 msgstr "Ndodhi një gabim, teksa ekzekutohej urdhri: %s"
 
-#: src/send_message.c:360
+#: src/send_message.c:361
 msgid "Connecting"
 msgstr "Po lidhet"
 
-#: src/send_message.c:365
+#: src/send_message.c:366
 msgid "Doing POP before SMTP..."
 msgstr "Po kryhet POP para SMTP-je…"
 
-#: src/send_message.c:368
+#: src/send_message.c:369
 msgid "POP before SMTP"
 msgstr "POP para SMTP-je"
 
-#: src/send_message.c:373
+#: src/send_message.c:374
 #, c-format
 msgid "Account '%s': Connecting to SMTP server: %s:%d..."
 msgstr "Llogaria “%s”: Po bëhet lidhja me shërbyesin SMTP: %s:%d…"
 
-#: src/send_message.c:446
+#: src/send_message.c:447
 msgid "Mail sent successfully."
 msgstr "Posta u dërgua me sukses."
 
-#: src/send_message.c:512
+#: src/send_message.c:513
 msgid "Sending HELO..."
 msgstr "Po dërgohet HELO…"
 
-#: src/send_message.c:513 src/send_message.c:518 src/send_message.c:523
+#: src/send_message.c:514 src/send_message.c:519 src/send_message.c:524
 msgid "Authenticating"
 msgstr "Po bëhet mirëfilltësimi"
 
-#: src/send_message.c:514 src/send_message.c:519
+#: src/send_message.c:515 src/send_message.c:520
 msgid "Sending message..."
 msgstr "Po dërgohet mesazhi…"
 
-#: src/send_message.c:517
+#: src/send_message.c:518
 msgid "Sending EHLO..."
 msgstr "Po dërgohet EHLO…"
 
-#: src/send_message.c:526
+#: src/send_message.c:527
 msgid "Sending MAIL FROM..."
 msgstr "Po dërgohet MAIL FROM…"
 
-#: src/send_message.c:530
+#: src/send_message.c:531
 msgid "Sending RCPT TO..."
 msgstr "Po dërgohet RCPT TO…"
 
-#: src/send_message.c:535
+#: src/send_message.c:536
 msgid "Sending DATA..."
 msgstr "Po dërgohen TË DHËNA…"
 
-#: src/send_message.c:539
+#: src/send_message.c:540
 msgid "Quitting..."
 msgstr "Po dilet…"
 
-#: src/send_message.c:568
+#: src/send_message.c:569
 #, c-format
 msgid "Sending message (%d / %d bytes)"
 msgstr "Po dërgohet mesazhi (%d / %d bajte)"
 
-#: src/send_message.c:621
+#: src/send_message.c:622
 msgid "Sending message"
 msgstr "Po dërgohet mesazhi"
 
-#: src/send_message.c:690 src/send_message.c:710
+#: src/send_message.c:691 src/send_message.c:711
 msgid "Error occurred while sending the message."
 msgstr "Ndodhi një gabim teksa dërgohej mesazhi."
 
-#: src/send_message.c:693
+#: src/send_message.c:694
 #, c-format
 msgid ""
 "Error occurred while sending the message:\n"
@@ -19781,7 +19835,7 @@ msgstr "Kusht:"
 msgid "Find _all"
 msgstr "Gjeji _krejt"
 
-#: src/summary_search.c:696 src/summaryview.c:1145 src/summaryview.c:1409
+#: src/summary_search.c:696 src/summaryview.c:1205 src/summaryview.c:1469
 #, c-format
 msgid "Searching in %s... \n"
 msgstr "Po kërkohet në %s… \n"
@@ -19794,282 +19848,282 @@ msgstr "U mbërrit në fillim të listës; të vazhdohet nga fundi?"
 msgid "End of list reached; continue from beginning?"
 msgstr "U mbërrit në fund të listës; të vazhdohet nga fillimi?"
 
-#: src/summaryview.c:427
+#: src/summaryview.c:432
 msgid "Re-edit"
 msgstr "Ripërpunojeni"
 
-#: src/summaryview.c:436
+#: src/summaryview.c:441
 msgid "R_edirect"
 msgstr "Ridr_ejtoje"
 
-#: src/summaryview.c:440
+#: src/summaryview.c:445
 msgid "Create _filter rule"
 msgstr "Krijoni rregull _filtrimi"
 
-#: src/summaryview.c:453
+#: src/summaryview.c:458
 msgid "_Set displayed columns"
 msgstr "_Ujdisni shtylla të shfaqura"
 
-#: src/summaryview.c:458
+#: src/summaryview.c:463
 msgid "_Lock column headers"
 msgstr "_Kyç krye shtyllash"
 
-#: src/summaryview.c:596
+#: src/summaryview.c:601
 msgid "Toggle quick search bar"
 msgstr "Shfaqni/fshihni shtyllë kërkimi të shpejtë"
 
-#: src/summaryview.c:633
+#: src/summaryview.c:638
 msgid "Toggle multiple selection"
 msgstr "Aktivizo/çaktivizo përzgjedhje të shumëfishtë"
 
-#: src/summaryview.c:1336
+#: src/summaryview.c:1396
 msgid "Process mark"
 msgstr "Përpunoje shenjën"
 
-#: src/summaryview.c:1337
+#: src/summaryview.c:1397
 msgid "Some marks are left. Process them?"
 msgstr "Janë lënë disa shenja. Të përpunohen?"
 
-#: src/summaryview.c:1388
+#: src/summaryview.c:1448
 #, c-format
 msgid "Scanning folder (%s)..."
 msgstr "Po kontrollohet dosja (%s)…"
 
-#: src/summaryview.c:1941 src/summaryview.c:1989
+#: src/summaryview.c:2001 src/summaryview.c:2049
 msgid "No more unread messages"
 msgstr "Pa mesazhe të tjerë të palexuar"
 
-#: src/summaryview.c:1942
+#: src/summaryview.c:2002
 msgid "No unread message found. Search from the end?"
 msgstr "S’u gjetën mesazhe të palexuar. Të kërkohet që nga fundi?"
 
-#: src/summaryview.c:1966
+#: src/summaryview.c:2026
 msgid "No unread messages."
 msgstr "S’u gjetën mesazhe të palexuar."
 
-#: src/summaryview.c:1990
+#: src/summaryview.c:2050
 msgid "No unread message found. Go to next folder?"
 msgstr "S’u gjetën mesazhe të palexuar. Të kalohet te dosja pasuese?"
 
-#: src/summaryview.c:2026 src/summaryview.c:2074
+#: src/summaryview.c:2086 src/summaryview.c:2134
 msgid "No more new messages"
 msgstr "Pa mesazhe të tjerë të rinj"
 
-#: src/summaryview.c:2027
+#: src/summaryview.c:2087
 msgid "No new message found. Search from the end?"
 msgstr "S’u gjetën mesazhe të rinj. Të kërkohet që nga fundi?"
 
-#: src/summaryview.c:2051
+#: src/summaryview.c:2111
 msgid "No new messages."
 msgstr "Pa mesazhe të rinj."
 
-#: src/summaryview.c:2075
+#: src/summaryview.c:2135
 msgid "No new message found. Go to next folder?"
 msgstr "S’u gjetën mesazhe të rinj. Të kalohet te dosja pasuese?"
 
-#: src/summaryview.c:2108 src/summaryview.c:2142
+#: src/summaryview.c:2168 src/summaryview.c:2202
 msgid "No more marked messages"
 msgstr "Pa mesazhe të tjerë me shenjë"
 
-#: src/summaryview.c:2109
+#: src/summaryview.c:2169
 msgid "No marked message found. Search from the end?"
 msgstr "S’u gjetën mesazhe me shenjë. Të kërkohet që nga fundi?"
 
-#: src/summaryview.c:2119
+#: src/summaryview.c:2179
 msgid "No marked messages."
 msgstr "Pa mesazhe me shenjë."
 
-#: src/summaryview.c:2143
+#: src/summaryview.c:2203
 msgid "No marked message found. Go to next folder?"
 msgstr "S’u gjetën mesazhe me shenjë. Të kalohet te dosja pasuese?"
 
-#: src/summaryview.c:2176 src/summaryview.c:2206
+#: src/summaryview.c:2236 src/summaryview.c:2266
 msgid "No more labeled messages"
 msgstr "Pa mesazhe të tjerë me etiketa"
 
-#: src/summaryview.c:2177
+#: src/summaryview.c:2237
 msgid "No labeled message found. Search from the end?"
 msgstr "S’u gjetën mesazhe me etiketë. Të kërkohet që nga fundi?"
 
-#: src/summaryview.c:2187 src/summaryview.c:2221
+#: src/summaryview.c:2247 src/summaryview.c:2281
 msgid "No labeled messages."
 msgstr "Pa mesazhe me etiketa."
 
-#: src/summaryview.c:2207
+#: src/summaryview.c:2267
 msgid "No labeled message found. Search from the beginning?"
 msgstr "S’u gjet mesazh me etiketë. Të kërkohet që nga fillimi?"
 
-#: src/summaryview.c:2530
+#: src/summaryview.c:2590
 msgid "Attracting messages by subject..."
-msgstr ""
+msgstr "Po bëhen tok mesazhet sipas subjektesh…"
 
-#: src/summaryview.c:2718
+#: src/summaryview.c:2778
 #, c-format
 msgid "%d deleted"
 msgstr "%d u fshi"
 
-#: src/summaryview.c:2722
+#: src/summaryview.c:2782
 #, c-format
 msgid "%s%d moved"
 msgstr "%s%d u lëviz"
 
-#: src/summaryview.c:2728
+#: src/summaryview.c:2788
 #, c-format
 msgid "%s%d copied"
 msgstr "%s%d u kopjua"
 
-#: src/summaryview.c:2742
+#: src/summaryview.c:2802
 msgid " item selected"
 msgid_plural " items selected"
 msgstr[0] " objekt i përzgjedhur"
 msgstr[1] " objekte të përzgjedhur"
 
-#: src/summaryview.c:2760 src/summaryview.c:2805
+#: src/summaryview.c:2820 src/summaryview.c:2865
 #, c-format
 msgid "%d new, %d unread, %d total (%s)"
 msgstr "%d të rinj, %d të palexuar, %dgjithsej (%s)"
 
-#: src/summaryview.c:2780
+#: src/summaryview.c:2840
 msgid "Message summary"
 msgstr "Përmbledhje mesazhesh"
 
-#: src/summaryview.c:2781
+#: src/summaryview.c:2841
 msgid "New:"
 msgstr "Të rinj:"
 
-#: src/summaryview.c:2782
+#: src/summaryview.c:2842
 msgid "Unread:"
 msgstr "Të palexuar:"
 
-#: src/summaryview.c:2783
+#: src/summaryview.c:2843
 msgid "Total:"
 msgstr "Gjithsej:"
 
-#: src/summaryview.c:2785
+#: src/summaryview.c:2845
 msgid "Marked:"
 msgstr "Me shenjë:"
 
-#: src/summaryview.c:2786
+#: src/summaryview.c:2846
 msgid "Replied:"
 msgstr "Me përgjigje:"
 
-#: src/summaryview.c:2787
+#: src/summaryview.c:2847
 msgid "Forwarded:"
 msgstr "Të përcjellë:"
 
-#: src/summaryview.c:2788
+#: src/summaryview.c:2848
 msgid "Locked:"
 msgstr "Të kyçur:"
 
-#: src/summaryview.c:2789
+#: src/summaryview.c:2849
 msgid "Ignored:"
 msgstr "Të shpërfillur:"
 
-#: src/summaryview.c:2790
+#: src/summaryview.c:2850
 msgid "Watched:"
 msgstr "Të vëzhguar:"
 
-#: src/summaryview.c:2800
+#: src/summaryview.c:2860
 #, c-format
 msgid "%d/%d selected (%s/%s), %d unread"
 msgstr "%d/%d të përzgjedhur (%s/%s), %d të palexuar"
 
-#: src/summaryview.c:2884
+#: src/summaryview.c:2944
 msgctxt "Column Header"
 msgid "_Mark"
 msgstr "_Vëri shenjë"
 
-#: src/summaryview.c:3090
+#: src/summaryview.c:3150
 msgid "Sorting summary..."
 msgstr "Po renditet përmbledhje…"
 
-#: src/summaryview.c:3262
+#: src/summaryview.c:3322
 msgid "Setting summary from message data..."
 msgstr "Po ujdiset përmbledhje nga të dhëna mesazhesh…"
 
-#: src/summaryview.c:3468
+#: src/summaryview.c:3528
 msgid "(No Date)"
 msgstr "(Pa Datë)"
 
-#: src/summaryview.c:3525
+#: src/summaryview.c:3585
 msgid "(No Recipient)"
 msgstr "(Pa Marrës)"
 
-#: src/summaryview.c:3573
+#: src/summaryview.c:3633
 #, c-format
 msgid "From: %s, on %s"
 msgstr "Nga: %s, në %s"
 
-#: src/summaryview.c:3581
+#: src/summaryview.c:3641
 #, c-format
 msgid "To: %s, on %s"
 msgstr "Për: %s, në %s"
 
-#: src/summaryview.c:4473
+#: src/summaryview.c:4533
 msgid "You're not the author of the article."
 msgstr "S’jeni autori i artikullit."
 
-#: src/summaryview.c:4563
+#: src/summaryview.c:4623
 #, c-format
 msgid "Do you really want to delete the selected message?"
 msgid_plural "Do you really want to delete the %d selected messages?"
 msgstr[0] "Doni vërtet të fshihet mesazhi i përzgjedhur?"
 msgstr[1] "Doni vërtet të fshihen %d mesazhet e përzgjedhur?"
 
-#: src/summaryview.c:4566
+#: src/summaryview.c:4626
 msgid "Delete message"
 msgid_plural "Delete messages"
 msgstr[0] "Fshije mesazhin"
 msgstr[1] "Fshiji mesazhet"
 
-#: src/summaryview.c:4730
+#: src/summaryview.c:4790
 msgid "Destination is same as current folder."
 msgstr "Vendmbërritja është e njëjtë me dosjen e tanishme."
 
-#: src/summaryview.c:4785
+#: src/summaryview.c:4845
 msgid "Select folder to move selected message to"
 msgid_plural "Select folder to move selected messages to"
 msgstr[0] "Përzgjidhni dosje ku të kalohet mesazhi i përzgjedhur"
 msgstr[1] "Përzgjidhni dosje ku të kalohen mesazhet e përzgjedhur"
 
-#: src/summaryview.c:4836
+#: src/summaryview.c:4896
 msgid "Destination to copy is same as current folder."
 msgstr "Vendmbërritja për kopjimin është e njëjtë me dosjen e tanishme."
 
-#: src/summaryview.c:4870
+#: src/summaryview.c:4930
 msgid "Select folder to copy selected message to"
 msgid_plural "Select folder to copy selected messages to"
 msgstr[0] "Përzgjidhni dosje ku të kopjohet mesazhi i përzgjedhur"
 msgstr[1] "Përzgjidhni dosje ku të kopjohen mesazhet e përzgjedhur"
 
-#: src/summaryview.c:5088
+#: src/summaryview.c:5148
 #, c-format
 msgid ""
 "You are about to print %d messages, one by one. Do you want to continue?"
 msgstr ""
 "Ju ndan një hap nga shtypja e %d mesazheve, një nga një. Doni të vazhdohet?"
 
-#: src/summaryview.c:5546
+#: src/summaryview.c:5606
 msgid "Building threads..."
 msgstr "Po ndërtohen rrjedha…"
 
-#: src/summaryview.c:5794
+#: src/summaryview.c:5854
 msgid "Skip these rules"
 msgstr "Anashkaloji këto rregulla"
 
-#: src/summaryview.c:5797
+#: src/summaryview.c:5857
 msgid "Apply these rules regardless of the account they belong to"
 msgstr "Aplikoji këto rregulla, pavarësisht llogarisë së cilës i takojnë"
 
-#: src/summaryview.c:5800
+#: src/summaryview.c:5860
 msgid "Apply these rules if they apply to the current account"
 msgstr "Aplikoji këto rregulla, nëse kanë vend për llogarinë e tanishme"
 
-#: src/summaryview.c:5829
+#: src/summaryview.c:5889
 msgid "Filtering"
 msgstr "Filtrim"
 
-#: src/summaryview.c:5830
+#: src/summaryview.c:5890
 msgid ""
 "There are some filtering rules that belong to an account.\n"
 "Please choose what to do with these rules:"
@@ -20077,77 +20131,77 @@ msgstr ""
 "Ka disa rregulla filtrimi që i takojnë një llogarie.\n"
 "Ju lutemi, zgjidhni ç’të bëhet me këto rregulla:"
 
-#: src/summaryview.c:5862
+#: src/summaryview.c:5922
 msgid "Filtering..."
 msgstr "Po filtrohet…"
 
-#: src/summaryview.c:5945
+#: src/summaryview.c:6005
 msgid "Processing configuration"
 msgstr "Po përpunohet formësimi"
 
-#: src/summaryview.c:6095
+#: src/summaryview.c:6155
 msgid "Do you really want to reset the color label of all selected messages?"
 msgstr ""
 "Doni vërtet të ricaktohet etiketa e ngjyrës për krejt mesazhet e përzgjedhur?"
 
-#: src/summaryview.c:6097
+#: src/summaryview.c:6157
 msgid "Do you really want to apply this color label to all selected messages?"
 msgstr ""
 "Doni vërtet të aplikohet kjo etiketë ngjyre për krejt mesazhet e përzgjedhur?"
 
-#: src/summaryview.c:6098
+#: src/summaryview.c:6158
 msgid "Reset color label"
 msgstr "Ricakto etiketë ngjyre"
 
-#: src/summaryview.c:6098
+#: src/summaryview.c:6158
 msgid "Set color label"
 msgstr "Cakto etiketë ngjyre"
 
-#: src/summaryview.c:6537
+#: src/summaryview.c:6597
 msgid "Ignored thread"
 msgstr "Rrjedhë e shpërfillur"
 
-#: src/summaryview.c:6539
+#: src/summaryview.c:6599
 msgid "Watched thread"
 msgstr "Rrjedhë e vëzhguar"
 
-#: src/summaryview.c:6547
+#: src/summaryview.c:6607
 msgid "Replied but also forwarded - click to see reply"
 msgstr "Me përgjigje, por edhe i përcjellë - klikoni që të shihni përgjigje"
 
-#: src/summaryview.c:6549
+#: src/summaryview.c:6609
 msgid "Replied - click to see reply"
 msgstr "Me përgjigje - klikoni që të shihni përgjigje"
 
-#: src/summaryview.c:6561
+#: src/summaryview.c:6621
 msgid "To be moved"
 msgstr "Për t’u lëvizur"
 
-#: src/summaryview.c:6563
+#: src/summaryview.c:6623
 msgid "To be copied"
 msgstr "Për t’u kopjuar"
 
-#: src/summaryview.c:6575
+#: src/summaryview.c:6635
 msgid "Signed, has attachment(s)"
 msgstr "I nënshkruar, ka bashkëngjitje()"
 
-#: src/summaryview.c:6579
+#: src/summaryview.c:6639
 msgid "Encrypted, has attachment(s)"
 msgstr "I fshehtëzuar, ka bashkëngjitje()"
 
-#: src/summaryview.c:6581
+#: src/summaryview.c:6641
 msgid "Encrypted"
 msgstr "I fshehtëzuar"
 
-#: src/summaryview.c:6583
+#: src/summaryview.c:6643
 msgid "Has attachment(s)"
 msgstr "Ka bashkëngjitje()"
 
-#: src/summaryview.c:8415
+#: src/summaryview.c:8479
 msgid "Go back to the folder list (You have unread messages)"
 msgstr "Kthehuni te lista e dosjeve (Keni mesazhe të palexuar)"
 
-#: src/summaryview.c:8420
+#: src/summaryview.c:8484
 msgid "Go back to the folder list"
 msgstr "Kthehu te lista e dosjeve"
 
@@ -20156,14 +20210,12 @@ msgid "_Open in web browser"
 msgstr "_Hape me shfletues"
 
 #: src/textview.c:246
-#, fuzzy
 msgid "Copy _link"
-msgstr "Kopjoji lidhjen"
+msgstr "Kopjoji _lidhjen"
 
 #: src/textview.c:247
-#, fuzzy
 msgid "Copy _clean link"
-msgstr "Kopjoji lidhjen"
+msgstr "Kopjoji lidhjen e _pastër"
 
 #: src/textview.c:254
 msgid "_Reply to this address"
@@ -21019,30 +21071,3 @@ msgid ""
 msgstr ""
 "Claws Mail-i s’është ende gati.\n"
 "Klikoni mbi “Ruaje”, që të fillohet."
-
-#, c-format
-#~ msgid "Processing (%s)...\n"
-#~ msgstr "Po përpunohet (%s)…\n"
-
-#, c-format
-#~ msgid "Choose this option to use %s compression by default"
-#~ msgstr "Zgjidheni këtë mundësi për të përdorur si parazgjedhje ngjeshje %s"
-
-#, c-format
-#~ msgid "Choose this option to use the %s as format by default"
-#~ msgstr "Zgjidheni këtë mundësi për të përdorur si parazgjedhje formatin %s"
-
-#~ msgid " virus."
-#~ msgstr " ."
-
-#~ msgid "Set feed properties"
-#~ msgstr "Ujdisni veti prurjeje"
-
-#~ msgid "Feed pr_operties"
-#~ msgstr "_Veti prurjeje"
-
-#~ msgid "Use regexp"
-#~ msgstr "Përdor shprehje të rregullt"
-
-#~ msgid "Copy this _link"
-#~ msgstr "Kopjo këtë _lidhje"
