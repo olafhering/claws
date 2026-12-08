@@ -1951,6 +1951,11 @@ static void return_receipt_send_clicked(NoticeView *noticeview, MsgInfo *msginfo
 	}
 
 	tmpmsginfo = procheader_parse_file(file, msginfo->flags, TRUE, TRUE);
+	if (!tmpmsginfo) {
+		g_warning("can't parse message file '%s'", file);
+		g_free(file);
+		return;
+	}
 	tmpmsginfo->folder = msginfo->folder;
 	tmpmsginfo->msgnum = msginfo->msgnum;
 
