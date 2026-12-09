@@ -109,7 +109,7 @@
       Empfängers (<quote>Lieber %N, ...</quote>), dem Datum usw.. 
       Bei der Umsetzung der Vorlage werden die dynamischen Felder 
       durch entsprechende Inhalte ersetzt. Sie können Vorlagen über 
-      das Men� <quote>Extras</quote> konfigurieren.
+      das Menü <quote>Extras</quote> konfigurieren.
     </para>
     <para>
       Wenn Sie eine Vorlage anwenden, werden Sie zum 
@@ -611,7 +611,7 @@
       Einstellungen, ohne die einige Benutzer (denen wir 
       entgegenkommen) schwerlich leben könnten, für die aber die 
       Bedienoberfläche kaum Platz bietet, wie wir glauben. Sie können 
-      folgende finden - und auch ver�ndern, solange Claws Mail nicht 
+      folgende finden - und auch verändern, solange Claws Mail nicht 
       aktiv ist - und zwar in 
       <filename>~/.claws-mail/clawsrc</filename>.
     </para>
