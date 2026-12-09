@@ -308,6 +308,33 @@ gchar *strcasestr(const gchar *haystack, const gchar *needle)
 }
 #endif /* HAVE_STRCASESTR */
 
+#ifndef HAVE_MEMMEM
+/* find the start of the first occurrence of the substring needle of length
+ * needlelen in the memory area haystack of length haystacklen. */
+void *memmem(const void *haystack, size_t haystacklen,
+	     const void *needle, size_t needlelen)
+{
+	const gchar *haystack_ = (const gchar *)haystack;
+	const gchar *needle_ = (const gchar *)needle;
+	const gchar *haystack_cur = haystack_;
+	size_t haystack_left = haystacklen;
+
+	if (needlelen == 0)
+		return (void *)haystack;
+
+	while (haystack_left >= needlelen &&
+	       (haystack_cur = memchr(haystack_cur, *needle_,
+				      haystack_left - needlelen + 1)) != NULL) {
+		if (memcmp(haystack_cur + 1, needle_ + 1, needlelen - 1) == 0)
+			return (void *)haystack_cur;
+		haystack_cur++;
+		haystack_left = haystacklen - (haystack_cur - haystack_);
+	}
+
+	return NULL;
+}
+#endif /* HAVE_MEMMEM */
+
 gchar *strncasestr(const gchar *haystack, gint haystack_len, const gchar *needle)
 {
 	register size_t needle_len;

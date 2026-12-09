@@ -301,6 +301,12 @@ gchar *strcrlftrunc	(gchar *str);
 gchar *strcasestr	(const gchar	*haystack,
 			 const gchar	*needle);
 #endif /* HAVE_STRCASESTR */
+#ifndef HAVE_MEMMEM
+void *memmem		(const void	*haystack,
+			 size_t		 haystacklen,
+			 const void	*needle,
+			 size_t		 needlelen);
+#endif /* HAVE_MEMMEM */
 gchar *strncasestr	(const gchar	*haystack,
 			 gint		 haystack_len,
 			 const gchar	*needle);
