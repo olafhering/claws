@@ -68,8 +68,7 @@ manualtxtdir=$(manualdir)
 $(foreach lang,$(LANGS),$(eval $(call BASE_template,$(lang),txt,$(DOCBOOK2TXT))))
 endif
 
-maintainer-clean:
-	-rm -f $(HTML_MANUALS) $(PDF_MANUALS) $(PS_MANUALS) $(TXT_MANUALS)
+MAINTAINERCLEANFILES=$(HTML_MANUALS) $(PDF_MANUALS) $(PS_MANUALS) $(TXT_MANUALS)
 
 endif
 
